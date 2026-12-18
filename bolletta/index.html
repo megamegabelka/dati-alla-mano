@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolletta di gas e luce: rata, prescrizione, voci — Dati alla Mano</title>
+<meta name="description" content="Tre strumenti gratuiti per la bolletta: ti spetta la rateizzazione? ci sono importi prescritti? da cosa è fatta la bolletta del gas? Con le fonti ARERA. Nessun dato salvato.">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.nav a{border:1px solid #2c3d4c;border-radius:99px;padding:5px 14px;text-decoration:none;color:var(--tx);font-size:14px}
+.nav a:hover{border-color:var(--acc)}
+.verdict{border-left:4px solid var(--mut);background:#1a2530;border-radius:0 10px 10px 0;padding:12px 16px;margin:14px 0}
+.verdict .big{font-size:26px}
+.verdict.yes{border-left-color:#6fbf73}.verdict.yes .big{color:#6fbf73}
+.verdict.no{border-left-color:var(--bad)}.verdict.no .big{color:var(--bad)}
+.verdict.nd{border-left-color:var(--acc)}.verdict.nd .big{color:var(--acc)}
+.verdict ul{margin:8px 0 0;padding-left:20px}
+.src{font-size:12px;color:var(--mut);margin-top:6px}
+table.t{width:100%;border-collapse:collapse}
+table.t td,table.t th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right}
+table.t td:first-child,table.t th:first-child{text-align:left}
+table.t th{font-size:13px;color:var(--mut);font-weight:600}
+.bar{height:8px;border-radius:4px;background:var(--acc);margin-top:3px}
+h2.sec{margin-top:44px;scroll-margin-top:12px}
+fieldset{border:0;padding:0;margin:0}
+.hide{display:none!important}
+</style>
+</head><body>
+<header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
+<main class="wrap">
+<h1>La bolletta di gas e luce: tre strumenti</h1>
+<p class="lead">Per chi ha ricevuto un conguaglio o una bolletta pesante. Ogni regola ha la sua fonte (ARERA). Niente cookie, niente contatori, niente dati salvati: i calcoli restano nel tuo browser.</p>
+<nav class="nav" aria-label="Strumenti">
+<a href="#rata">La rateizzazione mi spetta?</a>
+<a href="#prescr">Ci sono importi prescritti?</a>
+<a href="#gas">Scomponi la bolletta del gas</a>
+</nav>
+
+<!-- ============ 1. RATEIZZAZIONE ============ -->
+<h2 class="sec" id="rata">La rateizzazione mi spetta?</h2>
+<p class="lead">Rispondi alle domande: ti diciamo se, in base alle regole ARERA, la rata è un tuo <b>diritto</b> o dipende dal venditore.</p>
+<form class="card" id="fR" onsubmit="return false" autocomplete="off">
+  <label>1. Gas o luce?</label>
+  <div class="seg" id="rFuel">
+    <label><input type="radio" name="rFuel" value="gas" checked><span>Gas</span></label>
+    <label><input type="radio" name="rFuel" value="luce"><span>Luce</span></label>
+  </div>
+
+  <label>2. Che mercato?</label>
+  <div class="seg" id="rMkt">
+    <label><input type="radio" name="rMkt" value="libero" checked><span>Mercato libero</span></label>
+    <label><input type="radio" name="rMkt" value="protetto"><span>Tutela / PLACET / bonus</span></label>
+  </div>
+  <div class="hint">«Tutela» = maggior tutela (luce) o tutela della vulnerabilità (gas); PLACET = offerte a condizioni equiparate; bonus = clienti che ricevono il bonus sociale. Se non sai, guarda il «box dell'offerta» in bolletta.</div>
+
+  <div class="row">
+    <div><label for="rAmt">3. Importo della bolletta (€)</label><input id="rAmt" type="number" inputmode="decimal" min="0" step="0.01" value="320"></div>
+    <div></div>
+  </div>
+  <div class="row">
+    <div><label for="rDue">4. Scadenza di pagamento</label><input id="rDue" type="date"></div>
+    <div><label for="rToday">Data di oggi</label><input id="rToday" type="date"></div>
+  </div>
+  <div class="hint">La rata va chiesta al venditore <b>entro 10 giorni dalla scadenza</b>. Il giorno della scadenza è il giorno 0; il decimo giorno dopo è ancora valido, l'undicesimo no. Se sei al limite, scrivi subito.</div>
+
+  <div id="rProt" class="hide">
+    <label>5. È una bolletta di conguaglio (ricalcolo sui consumi reali)?</label>
+    <div class="seg" id="rRecalc">
+      <label><input type="radio" name="rRecalc" value="si" checked><span>Sì</span></label>
+      <label><input type="radio" name="rRecalc" value="no"><span>No</span></label>
+    </div>
+    <div id="rRecalcBox">
+      <div id="rLuceBox"><label for="rAvg">Media delle bollette stimate precedenti (€)</label><input id="rAvg" type="number" inputmode="decimal" min="0" step="0.01" value="60"></div>
+      <div id="rGasBox" class="hide">
+        <label for="rMax">La più alta tra le bollette stimate precedenti (€)</label><input id="rMax" type="number" inputmode="decimal" min="0" step="0.01" value="80">
+        <label>Le bollette sono mensili?</label>
+        <div class="seg" id="rMonthly"></div>
+        <label>L'aumento dipende solo dalla stagione (estate/inverno)?</label>
+        <div class="seg" id="rSeas"></div>
+      </div>
+    </div>
+    <label>Il contatore è risultato guasto e nel conto ci sono consumi non registrati?</label>
+    <div class="seg" id="rMeter"></div>
+    <div id="rMissBox" class="hide">
+      <label>Il contatore era accessibile e il ricalcolo nasce da letture mancate?</label>
+      <div class="seg" id="rMiss"></div>
+    </div>
+  </div>
+
+  <label id="rPerLbl">Il venditore ha rispettato la periodicità di fatturazione?</label>
+  <div class="seg" id="rPer"></div>
+  <div class="hint">Anche una sola volta fuori periodicità basta. La periodicità dovuta è scritta nel contratto e nella delibera 463/2016/R/com (TIF).</div>
+
+  <label>La somma ti sembra «anomala» secondo ARERA?</label>
+  <div class="seg" id="rAnom"></div>
+  <div class="hint">Il limite della somma «anomala» sul mercato libero (delibera 17/2016/R/com) non è nei dati che usiamo: non lo calcoliamo noi. Se non lo sai, scegli «Non so» e verifica sull'<a href="https://www.arera.it/atlante-per-il-consumatore/elettricita/la-bolletta/invio-e-pagamento/in-quali-casi-la-bolletta-puo-essere-pagata-a-rate" target="_blank" rel="noopener">Atlante ARERA</a>.</div>
+</form>
+<div id="rOut" aria-live="polite"></div>
+<div class="src">Fonti: ARERA, Atlante per il consumatore «In quali casi la bolletta può essere pagata a rate?» (<a href="https://www.arera.it/atlante-per-il-consumatore/elettricita/la-bolletta/invio-e-pagamento/in-quali-casi-la-bolletta-puo-essere-pagata-a-rate" target="_blank" rel="noopener">luce</a>, <a href="https://www.arera.it/atlante-per-il-consumatore/gas/la-bolletta/invio-e-pagamento/in-quali-casi-la-bolletta-puo-essere-pagata-a-rate" target="_blank" rel="noopener">gas</a>), «Come si può ottenere la rateizzazione»; delibere 463/2016/R/com (TIF, art. 2 e 3bis; <a href="https://www.arera.it/allegati/docs/16/463-16.pdf" target="_blank" rel="noopener">testo</a>), 555/2017/R/com, 362/2023/R/eel (TIV, art. 14), 100/2023/R/com (TIVG, art. 12). Consultate il 09.12.2026.</div>
+
+<!-- ============ 2. PRESCRIZIONE ============ -->
+<h2 class="sec" id="prescr">Ci sono importi prescritti?</h2>
+<p class="lead">Per i consumi di più di due anni fa puoi rifiutare il pagamento, ma <b>solo se lo chiedi per iscritto</b>. Inserisci il periodo di consumo e la data della bolletta.</p>
+<form class="card" id="fP" onsubmit="return false" autocomplete="off">
+  <label>1. Gas o luce?</label>
+  <div class="seg" id="pFuel">
+    <label><input type="radio" name="pFuel" value="gas" checked><span>Gas</span></label>
+    <label><input type="radio" name="pFuel" value="luce"><span>Luce</span></label>
+  </div>
+  <div class="row">
+    <div><label for="pStart">2. Inizio del periodo di consumo</label><input id="pStart" type="date" value="2024-01-01"></div>
+    <div><label for="pEnd">Fine del periodo di consumo</label><input id="pEnd" type="date" value="2025-12-31"></div>
+  </div>
+  <div><label for="pBill">3. Data della bolletta</label><input id="pBill" type="date"></div>
+  <div class="hint">Contiamo i due anni all'indietro dalla data della bolletta. Un consumo di esattamente due anni prima <b>non</b> è ancora «più vecchio di due anni».</div>
+</form>
+<div id="pOut" aria-live="polite"></div>
+<div class="src">Fonti: legge 205/2017 (bilancio 2018), art. 1 comma 4 e seguenti; delibera ARERA 569/2018/R/com: luce dal 1.03.2018, gas dal 1.01.2019 (<a href="https://www.arera.it/en/comunicati-stampa/dettaglio/it/com-stampa/18/181114c" target="_blank" rel="noopener">comunicato 14.11.2018</a>); legge 160/2019 (bilancio 2020): dal 1.01.2020 puoi invocare la prescrizione in ogni caso (<a href="https://www.arera.it/comunicati-stampa/dettaglio/it/com-stampa/20/200527" target="_blank" rel="noopener">comunicato 27.05.2020</a>); eccezioni: <a href="https://www.arera.it/comunicati-operatore/dettaglio/chiarimento-prescrizione-biennale-24" target="_blank" rel="noopener">chiarimento ARERA 01.03.2024</a> (art. 2941 n. 8 Codice civile); Atlante ARERA «Cosa occorre fare per non pagare…». Consultate il 09.12.2026.</div>
+
+<!-- ============ 3. GAS ============ -->
+<h2 class="sec" id="gas">Scomponi la bolletta del gas</h2>
+<p class="lead">Da cosa è fatto il conto del gas? Scegli i metri cubi e il mese del 2026: la somma si divide in quattro voci, con i prezzi ARERA.</p>
+<form class="card" id="fG" onsubmit="return false" autocomplete="off">
+  <div class="row">
+    <div><label for="gM3">Metri cubi (Smc)</label><input id="gM3" type="number" inputmode="decimal" min="0" step="1" value="1100"></div>
+    <div><label for="gMonth">Mese del 2026</label><select id="gMonth"></select></div>
+  </div>
+  <div class="hint">1.100 Smc l'anno è il consumo del «cliente tipo» ARERA. Il conto è: metri cubi × prezzo del mese scelto, come se tutto il consumo avvenisse a quel prezzo. Non è un conguaglio né una previsione.</div>
+</form>
+<div id="gOut" aria-live="polite"></div>
+<div class="warn"><b>Ordine di grandezza per i clienti in tutela della vulnerabilità</b> (circa 2,3 milioni di clienti). Sul mercato libero la voce «materia» (gas + vendita) è diversa, perché la fissa il contratto; trasporto e oneri sono quelli ARERA uguali per tutti, e le imposte seguono le stesse regole (IVA sul prezzo, accise sul volume), quindi la loro cifra cambia con la materia.</div>
+<div class="src">Fonti: ARERA, note sul valore CMEM,m per la tutela della vulnerabilità gas, 2026, prezzi in c€/Smc (imposte = accise + addizionale regionale + IVA): <a href="https://www.arera.it/fileadmin/allegati/com_stampa/26/Nota_CMEM_vulnerabili_gas_Giugno_2026.pdf" target="_blank" rel="noopener">giugno</a>, <a href="https://www.arera.it/comunicati-stampa/dettaglio/gas-valore-materia-prima-vulnerabilita-ottobre-2026" target="_blank" rel="noopener">ottobre</a>, <a href="https://www.arera.it/fileadmin/allegati/com_stampa/26/26.12.02_Nota_CMEM_vulnerabili_gas_novembre_2026bis.pdf" target="_blank" rel="noopener">novembre</a> (le altre note dello stesso anno sono nella stessa sezione del sito). Sono disponibili solo i mesi elencati: per gli altri non abbiamo il dato. «Nuova bolletta»: <a href="https://www.arera.it/nuova-bolletta" target="_blank" rel="noopener">delibera 315/2024/R/com</a>.</div>
+
+<h2>Se qualcosa non torna</h2>
+<div class="card"><ol class="q">
+<li><b>Scrivi al venditore (reclamo)</b> e conserva la prova dell'invio.</li>
+<li><b>Sportello per il consumatore</b> di ARERA: <b>800 166 654</b>.</li>
+<li><b>Servizio Conciliazione</b> di ARERA, se il venditore non risponde o non si trova un accordo.</li>
+</ol></div>
+
+<div class="warn"><b>Calcolo indicativo, non è consulenza legale.</b> Le regole sono quelle pubblicate da ARERA alla data di consultazione; i casi particolari (contratti, contatori, date al limite) vanno verificati con il venditore, con lo Sportello o con un'associazione dei consumatori.</div>
+
+<p><a href="#" data-link="video" target="_blank" rel="noopener">▶ Guarda il video con tutti i passaggi</a> · <a href="#" data-link="channel" target="_blank" rel="noopener">Canale Dati alla Mano</a></p>
+</main>
+<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie, contatori né salvataggi.</div></footer>
+<script src="../assets/config.js"></script>
+<script src="app.js"></script>
+</body></html>

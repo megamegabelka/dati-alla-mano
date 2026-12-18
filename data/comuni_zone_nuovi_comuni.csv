@@ -1,0 +1,200 @@
+comune,provincia,tipo,zona,gg_min,gg_max,costituenti
+Abetone Cutigliano,PT,fusione,,2901,4130,ABETONE (PT) F 4130; CUTIGLIANO (PT) E 2901
+Amblar-Don,TN,fusione,F,3906,3920,AMBLAR (TN) F 3920; DON (TN) F 3906
+Bardello con Malgesso e Bregano,VA,fusione,E,2513,2543,BARDELLO (VA) E 2513; BREGANO (VA) E 2543; MALGESSO (VA) E 2527
+Cadrezzate con Osmate,VA,fusione,E,2513,2585,CADREZZATE (VA) E 2513; OSMATE (VA) E 2585
+Casciana Terme Lari,PI,fusione,D,1747,1754,CASCIANA TERME (PI) D 1747; LARI (PI) D 1754
+Castegnero Nanto,VI,fusione,E,2271,2304,CASTEGNERO (VI) E 2304; NANTO (VI) E 2271
+Cellio con Breia,VC,fusione,F,3195,3356,BREIA (VC) F 3356; CELLIO (VC) F 3195
+Cembra Lisignago,TN,fusione,F,3299,3431,CEMBRA (TN) F 3431; LISIGNAGO (TN) F 3299
+Corteolona e Genzone,PV,fusione,E,2623,2628,CORTEOLONA (PV) E 2628; GENZONE (PV) E 2623
+Crespina Lorenzana,PI,fusione,D,1696,1750,CRESPINA (PI) D 1696; LORENZANA (PI) D 1750
+Ferentino,FR,fusione,E,2222,2587,FERENTINO (FR) E 2222; FERENTINO (FR) E 2587
+Fiumicello Villa Vicentina,UD,fusione,E,2246,2252,FIUMICELLO (UD) E 2246; VILLA VICENTINA (UD) E 2252
+Gattico-Veruno,NO,fusione,E,2769,2802,GATTICO (NO) E 2802; VERUNO (NO) E 2769
+Laterina Pergine Valdarno,AR,fusione,,2000,2188,LATERINA (AR) D 2000; PERGINE VALDARNO (AR) E 2188
+Lu e Cuccaro Monferrato,AL,fusione,E,2677,2740,CUCCARO MONFERRATO (AL) E 2677; LU (AL) E 2740
+Lusiana Conco,VI,fusione,F,3519,3656,CONCO (VI) F 3656; LUSIANA (VI) F 3519
+Maccagno con Pino e Veddasca,VA,fusione,,2415,3362,MACCAGNO (VA) E 2415; VEDDASCA (VA) F 3362
+Montescudo-Monte Colombo,RN,fusione,E,2559,2651,MONTE COLOMBO (FO) E 2559; MONTESCUDO (FO) E 2651
+Moransengo-Tonengo,AT,fusione,E,2818,2843,MORANSENGO (AT) E 2818; TONENGO (AT) E 2843
+Piadena Drizzona,CR,fusione,E,2389,2389,DRIZZONA (CR) E 2389; PIADENA (CR) E 2389
+Pieve di Bono-Prezzo,TN,fusione,F,3193,3427,PIEVE DI BONO (TN) F 3193; PREZZO (TN) F 3427
+Pratovecchio Stia,AR,fusione,E,2234,2264,PRATOVECCHIO (AR) E 2234; STIA (AR) E 2264
+Rivignano Teor,UD,fusione,E,2411,2413,RIVIGNANO (UD) E 2413; TEOR (UD) E 2411
+Sassocorvaro Auditore,PU,fusione,E,2290,2336,AUDITORE (PS) E 2290; SASSOCORVARO (PS) E 2336
+Sermide e Felonica,MN,fusione,E,2355,2355,FELONICA (MN) E 2355; SERMIDE (MN) E 2355
+Sillano Giuncugnano,LU,fusione,F,3194,3408,GIUNCUGNANO (LU) F 3408; SILLANO (LU) F 3194
+Sissa Trecasali,PR,fusione,E,2498,2499,SISSA (PR) E 2498; TRECASALI (PR) E 2499
+Solbiate con Cagno,CO,fusione,E,2705,2762,CAGNO (CO) E 2705; SOLBIATE (CO) E 2762
+Sorbolo Mezzani,PR,fusione,E,2359,2439,MEZZANI (PR) E 2439; SORBOLO (PR) E 2359
+Valvasone Arzene,PN,fusione,E,2496,2502,ARZENE (PN) E 2502; VALVASONE (PN) E 2496
+Alpago,BL,non_risolto,,,,
+Alta Val Tidone,PC,non_risolto,,,,
+Alta Valle Intelvi,CO,non_risolto,,,,
+Altavalle,TN,non_risolto,,,,
+Alto Reno Terme,BO,non_risolto,,,,
+Alto Sermenza,VC,non_risolto,,,,
+Altopiano della Vigolana,TN,non_risolto,,,,
+Bajardo,IM,non_risolto,,,,
+Baranzate,MI,non_risolto,,,,
+Barberino Tavarnelle,FI,non_risolto,,,,
+Bedollo,TN,non_risolto,,,,
+Borgo Chiese,TN,non_risolto,,,,
+Borgo Lares,TN,non_risolto,,,,
+Borgo Mantovano,MN,non_risolto,,,,
+Borgo Valbelluna,BL,non_risolto,,,,
+Borgo Veneto,PD,non_risolto,,,,
+Borgo d'Anaunia,TN,non_risolto,,,,
+Borgocarbonara,MN,non_risolto,,,,
+Borgomezzavalle,VB,non_risolto,,,,
+Budoni,OT,non_risolto,,,,
+Buja,UD,non_risolto,,,,
+Casalattico,FR,non_risolto,,,,
+Casali del Manco,CS,non_risolto,,,,
+Castel Ivano,TN,non_risolto,,,,
+Castelfranco Piandiscò,AR,non_risolto,,,,
+Castelgerundo,LO,non_risolto,,,,
+Cavallino-Treporti,VE,non_risolto,,,,
+Centro Valle Intelvi,CO,non_risolto,,,,
+Colceresa,VI,non_risolto,,,,
+Colli Verdi,PV,non_risolto,,,,
+Colli al Metauro,PU,non_risolto,,,,
+Colverde,CO,non_risolto,,,,
+Comano Terme,TN,non_risolto,,,,
+Contà,TN,non_risolto,,,,
+Due Carrare,PD,non_risolto,,,,
+Escalaplano,CA,non_risolto,,,,
+Escolca,CA,non_risolto,,,,
+Esterzili,CA,non_risolto,,,,
+Figline e Incisa Valdarno,FI,non_risolto,,,,
+Fiscaglia,FE,non_risolto,,,,
+Fonte Nuova,RM,non_risolto,,,,
+Genoni,CA,non_risolto,,,,
+Gergei,CA,non_risolto,,,,
+Isili,CA,non_risolto,,,,
+Jesolo,VE,non_risolto,,,,
+Jonadi,VV,non_risolto,,,,
+La Valletta Brianza,LC,non_risolto,,,,
+Ledro,TN,non_risolto,,,,
+Luni,SP,non_risolto,,,,
+Madruzzo,TN,non_risolto,,,,
+Mappano,TO,non_risolto,,,,
+Misiliscemi,TP,non_risolto,,,,
+Monte Grimano Terme,PU,non_risolto,,,,
+Montoro,AV,non_risolto,,,,
+Novella,TN,non_risolto,,,,
+Nuragus,CA,non_risolto,,,,
+Nurallao,CA,non_risolto,,,,
+Nurri,CA,non_risolto,,,,
+Nusco,AV,non_risolto,,,,
+Ollastra,OR,non_risolto,,,,
+Orroli,CA,non_risolto,,,,
+Padru,OT,non_risolto,,,,
+Pieve del Grappa,TV,non_risolto,,,,
+Poirino,TO,non_risolto,,,,
+Porte di Rendena,TN,non_risolto,,,,
+Porto Viro,RO,non_risolto,,,,
+Predaia,TN,non_risolto,,,,
+Primiero San Martino di Castrozza,TN,non_risolto,,,,
+Rapolla,PZ,non_risolto,,,,
+Rio,LI,non_risolto,,,,
+Riva del Po,FE,non_risolto,,,,
+Sadali,CA,non_risolto,,,,
+San Giovanni di Fassa,TN,non_risolto,,,,
+San Teodoro,OT,non_risolto,,,,
+Sant'Omobono Terme,BG,non_risolto,,,,
+Santa Caterina d'Este,PD,non_risolto,,,,
+Santa Caterina dello Ionio,CZ,non_risolto,,,,
+Sappada,UD,non_risolto,,,,
+Sella Giudicarie,TN,non_risolto,,,,
+Serri,CA,non_risolto,,,,
+Setteville,BL,non_risolto,,,,
+Terre Roveresche,PU,non_risolto,,,,
+Terre d'Adige,TN,non_risolto,,,,
+Terre del Reno,FE,non_risolto,,,,
+Tre Ville,TN,non_risolto,,,,
+Trecastelli,AN,non_risolto,,,,
+Tremezzina,CO,non_risolto,,,,
+Tresignana,FE,non_risolto,,,,
+Val Liona,VI,non_risolto,,,,
+Val di Chy,TO,non_risolto,,,,
+Val di Zoldo,BL,non_risolto,,,,
+Valbrenta,VI,non_risolto,,,,
+Valchiusa,TO,non_risolto,,,,
+Valdaone,TN,non_risolto,,,,
+Valdilana,BI,non_risolto,,,,
+Valfornace,MC,non_risolto,,,,
+Valle Cannobina,VB,non_risolto,,,,
+Vallefoglia,PU,non_risolto,,,,
+Vallelaghi,TN,non_risolto,,,,
+Valsamoggia,BO,non_risolto,,,,
+Valvarrone,LC,non_risolto,,,,
+Ventasso,RE,non_risolto,,,,
+Verderio,LC,non_risolto,,,,
+Villanova Tulo,CA,non_risolto,,,,
+Ville d'Anaunia,TN,non_risolto,,,,
+Ville di Fiemme,TN,non_risolto,,,,
+Agliano Terme,AT,rinomina_o_fusione_parziale,E,2703,2703,AGLIANO (AT) E 2703
+Alluvioni Piovera,AL,rinomina_o_fusione_parziale,E,2554,2554,PIOVERA (AL) E 2554
+Barbarano Mossano,VI,rinomina_o_fusione_parziale,E,2384,2384,MOSSANO (VI) E 2384
+Bastia Umbra,PG,rinomina_o_fusione_parziale,D,1994,1994,BASTIA (PG) D 1994
+Borgo Virgilio,MN,rinomina_o_fusione_parziale,E,2388,2388,VIRGILIO (MN) E 2388
+Brembate,BG,rinomina_o_fusione_parziale,E,2428,2428,BRAMBATE (BG) E 2428
+Brenzone sul Garda,VR,rinomina_o_fusione_parziale,D,2099,2099,BRENZONE (VR) D 2099
+Caderzone Terme,TN,rinomina_o_fusione_parziale,F,3519,3519,CADERZONE (TN) F 3519
+Calatafimi-Segesta,TP,rinomina_o_fusione_parziale,C,1230,1230,CALATAFIMI (TP) C 1230
+Calliano Monferrato,AT,rinomina_o_fusione_parziale,E,2699,2699,CALLIANO (AT) E 2699
+Campolongo Tapogliano,UD,rinomina_o_fusione_parziale,E,2270,2270,TAPOGLIANO (UD) E 2270
+Campospinoso Albaredo,PV,rinomina_o_fusione_parziale,E,2628,2628,CAMPOSPINOSO (PV) E 2628
+Capaccio Paestum,SA,rinomina_o_fusione_parziale,D,1661,1661,CAPACCIO (SA) D 1661
+Casorzo Monferrato,AT,rinomina_o_fusione_parziale,E,2713,2713,CASORZO (AT) E 2713
+Castellania Coppi,AL,rinomina_o_fusione_parziale,E,2818,2818,CASTELLANIA (AL) E 2818
+Castellinaldo d'Alba,CN,rinomina_o_fusione_parziale,E,2522,2522,CASTELLINALDO (CN) E 2522
+Corigliano-Rossano,CS,rinomina_o_fusione_parziale,C,1146,1146,ROSSANO (CS) C 1146
+Cornale e Bastida,PV,rinomina_o_fusione_parziale,E,2619,2619,CORNALE (PV) E 2619
+Costa Serina,BG,rinomina_o_fusione_parziale,F,3302,3302,COSTA DI SERINA (BG) F 3302
+Costermano sul Garda,VR,rinomina_o_fusione_parziale,E,2682,2682,COSTERMANO (VR) E 2682
+Dimaro Folgarida,TN,rinomina_o_fusione_parziale,F,3586,3586,DIMARO (TN) F 3586
+Fabbriche di Vergemoli,LU,rinomina_o_fusione_parziale,E,2988,2988,VERGEMOLI (LU) E 2988
+Fubine Monferrato,AL,rinomina_o_fusione_parziale,E,2643,2643,FUBINE (AL) E 2643
+Garniga Terme,TN,rinomina_o_fusione_parziale,F,3654,3654,GARNIGA (TN) F 3654
+Godiasco Salice Terme,PV,rinomina_o_fusione_parziale,E,2690,2690,GODIASCO (PV) E 2690
+Grana Monferrato,AT,rinomina_o_fusione_parziale,E,2725,2725,GRANA (AT) E 2725
+Gravedona ed Uniti,CO,rinomina_o_fusione_parziale,E,2355,2355,GRAVEDONA (CO) E 2355
+Lonato del Garda,BS,rinomina_o_fusione_parziale,E,2399,2399,LONATO (BS) E 2399
+Monguelfo-Tesido,BZ,rinomina_o_fusione_parziale,F,4323,4323,MONGUELFO (BZ) F 4323
+Montagna sulla strada del vino,BZ,rinomina_o_fusione_parziale,F,3182,3182,MONTAGNA (BZ) F 3182
+Montalto Carpasio,IM,rinomina_o_fusione_parziale,E,2958,2958,CARPASIO (IM) E 2958
+Montemagno Monferrato,AT,rinomina_o_fusione_parziale,E,2701,2701,MONTEMAGNO (AT) E 2701
+Montiglio Monferrato,AT,rinomina_o_fusione_parziale,E,2752,2752,MONTIGLIO (AT) E 2752
+Murisengo Monferrato,AL,rinomina_o_fusione_parziale,E,2766,2766,MURISENGO (AL) E 2766
+Negrar di Valpolicella,VR,rinomina_o_fusione_parziale,E,2605,2605,NEGRAR (VR) E 2605
+Paganico Sabino,RI,rinomina_o_fusione_parziale,E,2675,2675,PAGANICO (RI) E 2675
+Poggio Torriana,RN,rinomina_o_fusione_parziale,E,2588,2588,TORRIANA (FO) E 2588
+Polesine Zibello,PR,rinomina_o_fusione_parziale,E,2376,2376,ZIBELLO (PR) E 2376
+Popoli Terme,PE,rinomina_o_fusione_parziale,D,1653,1653,POPOLI (PE) D 1653
+Presicce-Acquarica,LE,rinomina_o_fusione_parziale,C,1332,1332,PRESICCE (LE) C 1332
+Puegnago del Garda,BS,rinomina_o_fusione_parziale,E,2530,2530,PUEGNAGO SUL GARDA (BS) E 2530
+Quaregna Cerreto,BI,rinomina_o_fusione_parziale,E,2642,2642,QUAREGNA (VC) E 2642
+Rivanazzano Terme,PV,rinomina_o_fusione_parziale,E,2685,2685,RIVANAZZANO (PV) E 2685
+Roncegno Terme,TN,rinomina_o_fusione_parziale,F,3120,3120,RONCEGNO (TN) F 3120
+Ruffrè-Mendola,TN,rinomina_o_fusione_parziale,F,4263,4263,RUFFRÈ (TN) F 4263
+Saint-Rhémy-en-Bosses,AO,rinomina_o_fusione_parziale,F,4511,4511,SAINT RHEMY (AO) F 4511
+Salorno sulla strada del vino,BZ,rinomina_o_fusione_parziale,E,2740,2740,SALORNO (BZ) E 2740
+San Giorgio Bigarello,MN,rinomina_o_fusione_parziale,E,2388,2388,BIGARELLO (MN) E 2388
+San Lorenzo Dorsino,TN,rinomina_o_fusione_parziale,F,3381,3381,DORSINO (TN) F 3381
+San Marcello Piteglio,PT,rinomina_o_fusione_parziale,E,2933,2933,PITEGLIO (PT) E 2933
+Scarperia e San Piero,FI,rinomina_o_fusione_parziale,E,2212,2212,SCARPERIA (FI) E 2212
+Soraga di Fassa,TN,rinomina_o_fusione_parziale,F,4294,4294,SORAGA (TN) F 4294
+Telese Terme,BN,rinomina_o_fusione_parziale,C,1170,1170,TELESE (BN) C 1170
+Torrioni,AV,rinomina_o_fusione_parziale,E,2269,2269,TORRIONE (AV) E 2269
+Tremosine sul Garda,BS,rinomina_o_fusione_parziale,E,2162,2162,TREMOSINE (BS) E 2162
+Treppo Ligosullo,UD,rinomina_o_fusione_parziale,F,3680,3680,LIGOSULLO (UD) F 3680
+Trinità d'Agultu e Vignola,OT,rinomina_o_fusione_parziale,D,1610,1610,TRINITA D'AGULTU E VIGNOLAS (SS) D 1610
+Tripi - Abakainon,ME,rinomina_o_fusione_parziale,C,1396,1396,TRIPI (ME) C 1396
+Trodena nel parco naturale,BZ,rinomina_o_fusione_parziale,F,4172,4172,TRODENA (BZ) F 4172
+Uggiate con Ronago,CO,rinomina_o_fusione_parziale,E,2637,2637,RONAGO (CO) E 2637
+Val Brembilla,BG,rinomina_o_fusione_parziale,E,2775,2775,BREMBILLA (BG) E 2775
+Venaria Reale,TO,rinomina_o_fusione_parziale,E,2555,2555,VENARIA (TO) E 2555
+Vermezzo con Zelo,MI,rinomina_o_fusione_parziale,E,2586,2586,VERMEZZO (MI) E 2586

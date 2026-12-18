@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media o mediana: dove ti trovi? — Dati alla Mano</title>
+<meta name="description" content="Dove ti collochi tra gli stipendi italiani? Confronta il tuo stipendio lordo con mediana e media (Eurostat SES 2022) e il reddito della tua famiglia con la mediana ISTAT. Nessun dato salvato.">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.nav a{border:1px solid #2c3d4c;border-radius:99px;padding:5px 14px;text-decoration:none;color:var(--tx);font-size:14px}
+.nav a:hover{border-color:var(--acc)}
+.src{font-size:12px;color:var(--mut);margin-top:8px}
+table.t{width:100%;border-collapse:collapse;margin-top:10px}
+table.t td,table.t th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right}
+table.t td:first-child,table.t th:first-child{text-align:left}
+table.t th{font-size:13px;color:var(--mut);font-weight:600}
+h2.sec{margin-top:44px;scroll-margin-top:12px}
+.lordo{display:inline-block;font-family:Anton,Impact,sans-serif;letter-spacing:.03em;font-size:22px;color:var(--acc);border:2px solid var(--acc);border-radius:8px;padding:2px 12px;margin:6px 0 4px}
+.scale{position:relative;height:110px;margin:30px 6px 6px}
+.scale .track{position:absolute;left:0;right:0;top:34px;height:8px;border-radius:4px;background:linear-gradient(90deg,#22303c,#3a5068)}
+.scale .mk{position:absolute;top:26px;transform:translateX(-50%);text-align:center;font-size:11px;color:var(--mut);line-height:1.2}
+.scale .mk i{display:block;width:2px;height:24px;background:var(--mut);margin:0 auto 2px}
+.scale .mk span{display:block;position:absolute;top:28px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.scale .mk.mean i{background:var(--blue)}.scale .mk.mean span{top:48px;color:var(--blue)}
+.scale .you{position:absolute;top:-6px;transform:translateX(-50%);text-align:center;font-size:12px;color:var(--acc);font-weight:700;line-height:1.15}
+.scale .you:after{content:"";display:block;width:3px;height:46px;background:var(--acc);margin:2px auto 0}
+.scale .you span{display:block;white-space:nowrap}
+ol.q li{margin:10px 0}
+.hide{display:none!important}
+</style>
+</head><body>
+<header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
+<main class="wrap">
+<h1>Media o mediana: dove ti trovi?</h1>
+<p class="lead">Per chi ha sentito «lo stipendio medio in Italia è…» e si è chiesto se vale anche per lui. Ogni numero ha la sua fonte. Niente cookie, niente contatori, niente dati salvati: i calcoli restano nel tuo browser.</p>
+<nav class="nav" aria-label="Strumenti">
+<a href="#dove">Dove mi trovo? (stipendio lordo)</a>
+<a href="#famiglia">Reddito della famiglia</a>
+<a href="#eta">Per età</a>
+<a href="#detector">Detector delle medie</a>
+</nav>
+
+<!-- ============ 1. DOVE MI TROVO ============ -->
+<h2 class="sec" id="dove">Dove mi trovo? Stipendio lordo</h2>
+<span class="lordo">LORDO, non netto</span>
+<p class="lead">Inserisci la retribuzione <b>lorda mensile di un mese normale</b>: nel cedolino è la riga «totale competenze». Non un mese di dicembre, non con la tredicesima, non con premi una tantum.</p>
+<form class="card" id="fL" onsubmit="return false" autocomplete="off">
+  <label for="gross">Retribuzione lorda mensile (€)</label>
+  <input id="gross" type="number" inputmode="decimal" min="0" step="1" placeholder="es. 2200">
+  <label>Orario di lavoro</label>
+  <div class="seg">
+    <label><input type="radio" name="wt" value="FT" checked><span>Tempo pieno</span></label>
+    <label><input type="radio" name="wt" value="PT"><span>Tempo parziale</span></label>
+    <label><input type="radio" name="wt" value="TOTAL"><span>Tutti insieme</span></label>
+  </div>
+  <div class="hint">Per il tempo parziale conta l'importo che prendi davvero, non quello «rapportato a tempo pieno».</div>
+</form>
+<div id="locOut" aria-live="polite"></div>
+
+<!-- ============ 2. FAMIGLIA ============ -->
+<h2 class="sec" id="famiglia">Conosci solo la somma che arriva sul conto? Il reddito della famiglia</h2>
+<p class="lead">Se non hai il lordo, confronta il <b>netto di tutta la famiglia</b> (stipendi, pensioni, altri redditi, al mese) con la mediana ISTAT per tipo di famiglia.</p>
+<form class="card" id="fF" onsubmit="return false" autocomplete="off">
+  <div class="row">
+    <div><label for="net">Reddito netto mensile della famiglia (€)</label><input id="net" type="number" inputmode="decimal" min="0" step="1" placeholder="es. 2800"></div>
+    <div><label for="ftype">Tipo di famiglia</label>
+      <select id="ftype">
+        <option value="tutte">Tutte le famiglie</option>
+        <option value="coppiefigli">Coppia con figli</option>
+        <option value="monogenitore">Un solo genitore con figli</option>
+        <option value="anziani">Anziano che vive solo</option>
+      </select></div>
+  </div>
+</form>
+<div id="famOut" aria-live="polite"></div>
+
+<!-- ============ 3. ETÀ ============ -->
+<h2 class="sec" id="eta">Per età: quanto si stacca la media dalla mediana</h2>
+<div class="card" id="ageOut"></div>
+
+<!-- ============ 4. DETECTOR ============ -->
+<h2 class="sec" id="detector">Detector delle medie: tre domande a ogni notizia</h2>
+<p class="lead">Quando leggi «stipendio medio», «reddito medio», «in media guadagnano…», fermati e chiediti:</p>
+<ol class="q card">
+  <li><b>Media o mediana?</b> La media somma tutto e divide per le persone: pochi valori molto alti la alzano. La mediana è il valore di chi sta in mezzo: metà prende meno, metà di più. Se la notizia dice solo «media», non sai cosa fa la persona «in mezzo».</li>
+  <li><b>Di chi?</b> Tutti i lavoratori o solo il tempo pieno? Solo il settore privato (come INPS)? Chi presenta la dichiarazione dei redditi (MEF)? Le famiglie (ISTAT)? Sono popolazioni diverse: per questo in Italia circolano più «stipendi medi» diversi, e nessuno è sbagliato.</li>
+  <li><b>Lordo o netto, all'ora o all'anno?</b> Il lordo è prima di tasse e contributi, il netto è quello che arriva sul conto. L'ora, il mese e l'anno non si confrontano tra loro. E «per famiglia» non è «per persona».</li>
+</ol>
+<div class="warn">Questo non vuol dire che «la media menta»: serve per le tasse e per i totali. Serve solo sapere quale numero stai leggendo.</div>
+
+<p style="margin:26px 0"><a class="card" data-link="video" style="display:block;text-decoration:none;color:var(--tx)"><span class="tag">Video 22</span> <b>Guarda il video</b> — perché media e mediana raccontano storie diverse</a></p>
+
+<h2 class="sec" id="fonti">Fonti</h2>
+<ul class="src" style="font-size:14px;color:var(--mut)">
+<li>Eurostat, Structure of earnings survey 2022 (SES), tabelle <code>earn_ses_monthly</code>, <code>earn_ses_hourly</code> — retribuzione lorda, ottobre 2022 (mensile) / ora (orario); imprese con almeno 10 dipendenti, esclusi agricoltura e pubblica amministrazione; l'indagine si ripete ogni quattro anni. <a href="https://ec.europa.eu/eurostat/databrowser/view/earn_ses_monthly/default/table">link</a></li>
+<li>ISTAT, «Condizioni di vita e reddito delle famiglie, anni 2024–2025», 2 aprile 2026 (indagine EU-SILC, redditi 2024). <a href="https://www.istat.it/comunicato-stampa/condizioni-di-vita-e-reddito-delle-famiglie-anni-2024-2025/">link</a></li>
+<li>INPS, «Osservatorio sui lavoratori dipendenti del settore privato: i dati 2024» (18 novembre 2025): retribuzioni medie annue +3,4%. <a href="https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.11.osservatorio-lavoratori-dipendenti-del-settore-privato-i-dati-2024.html">link</a></li>
+</ul>
+<p class="hint">Che cosa non c'è: la posizione esatta in classifica (i dati danno solo D1, mediana e D9 per il lordo mensile, e la sola mediana per i tipi di famiglia) e un confronto tra stipendio netto singolo e dati lordi.</p>
+</main>
+<footer><div class="wrap">Dati alla Mano · <a href="#" data-link="channel">canale YouTube</a> · Strumenti informativi, non consulenza.</div></footer>
+<script src="../assets/config.js"></script>
+<script src="app.js"></script>
+</body></html>

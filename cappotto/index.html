@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cappotto e finestre: quando si ripagano? — Dati alla Mano</title>
+<meta name="description" content="Calcola risparmio all'anno e anni per ripagarsi di finestre, cappotto e isolamento del tetto, con i dati ENEA 2026.">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
+<main class="wrap">
+<h1>Cappotto e finestre: in quanti anni si ripagano?</h1>
+<p class="lead">Stima basata sui costi e sui risparmi dichiarati a ENEA nel 2025 per zona climatica, contro il prezzo del gas. Nessun dato viene salvato.</p>
+
+<form class="card" id="f" onsubmit="return false" autocomplete="off">
+  <label for="q">1. Dove si trova la casa? <small class="hint">(cerca il comune)</small></label>
+  <input id="q" type="search" placeholder="es. Bologna" aria-describedby="zhint">
+  <div id="sugg" class="sugg" hidden></div>
+  <div class="row">
+    <div>
+      <label for="zone">Zona climatica</label>
+      <select id="zone">
+        <option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E" selected>E</option><option value="F">F</option>
+      </select>
+    </div>
+    <div><label>Comune scelto</label><div id="comune" class="hint" style="padding:10px 0">—</div></div>
+  </div>
+  <div class="hint" id="zhint">Non trovi il comune? Scegli la zona a mano. Per sapere la tua: tabella A del <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1993-08-26;412" target="_blank" rel="noopener">DPR 412/1993</a> (Normattiva) o l'attestato APE.</div>
+
+  <label>2. Che lavoro?</label>
+  <div class="seg" id="work">
+    <label><input type="radio" name="work" value="finestre" checked><span>Finestre</span></label>
+    <label><input type="radio" name="work" value="cappotto"><span>Cappotto</span></label>
+    <label><input type="radio" name="work" value="tetto"><span>Tetto / sottotetto</span></label>
+  </div>
+
+  <label>3. Quanto costa?</label>
+  <div class="seg" id="mode">
+    <label><input type="radio" name="mode" value="eur" checked><span>Ho il preventivo (€)</span></label>
+    <label><input type="radio" name="mode" value="m2"><span>Metri quadri × prezzo medio</span></label>
+  </div>
+  <div id="boxEur"><label for="spend">Spesa totale (€)</label><input id="spend" type="number" inputmode="decimal" min="0" step="100" value="10000"></div>
+  <div id="boxM2" hidden>
+    <div class="row">
+      <div><label for="area">Superficie (m²)</label><input id="area" type="number" inputmode="decimal" min="0" step="1" value="20"></div>
+      <div><label for="ppm">Prezzo medio ENEA (€/m²)<span id="ppmInfo"></span></label><input id="ppm" type="number" inputmode="decimal" min="0" step="1"></div>
+    </div>
+    <div class="hint">Prezzo medio dichiarato a ENEA per questo lavoro; puoi sostituirlo con quello del tuo preventivo.</div>
+  </div>
+
+  <label for="ded">4. Detrazione fiscale</label>
+  <select id="ded"><option value="0">Nessuna (0%)</option><option value="0.36">36% (altre abitazioni)</option><option value="0.5" selected>50% (abitazione principale)</option></select>
+  <div class="hint">Aliquote 2025–2026 (Ecobonus/Bonus Casa). È uno sconto sull'IRPEF in 10 quote annuali: se l'imposta è bassa non recuperi tutta la quota. Il conto qui sotto è una semplificazione.</div>
+
+  <label>5. Prezzo del gas</label>
+  <div class="seg" id="gasmode">
+    <label><input type="radio" name="gasmode" value="def" checked><span>0,114 e 0,167 €/kWh</span></label>
+    <label><input type="radio" name="gasmode" value="own"><span>Il mio prezzo</span></label>
+  </div>
+  <div id="boxGas" hidden>
+    <div class="row">
+      <div><label for="gasSmc">€ per Smc (dalla bolletta)</label><input id="gasSmc" type="number" inputmode="decimal" min="0" step="0.01" value="1.20"></div>
+      <div><label>Equivale a</label><div id="gasKwh" class="big" style="font-size:22px;padding-top:6px"></div></div>
+    </div>
+    <div class="hint">1 Smc = 10,70 kWh. Usa il prezzo totale con tasse e trasporto, diviso per i Smc fatturati.</div>
+  </div>
+</form>
+
+<div id="out" aria-live="polite"></div>
+
+<h2>Quanto dura quello che compri?</h2>
+<div class="card" id="life"></div>
+
+<h2>4 domande da fare a chi vende</h2>
+<div class="card"><ol class="q">
+<li><b>Su che base è calcolato il risparmio?</b> Un calcolo (APE, standard) o consumi misurati? I calcoli tendono a sovrastimare il risparmio.</li>
+<li><b>Il risparmio è sul conto o sulle perdite di calore?</b> «−40% di dispersioni» non è «−40% in bolletta».</li>
+<li><b>Con quale prezzo del gas e quale detrazione hai fatto il conto?</b> Fatti dare i numeri, e rifalli con il tuo prezzo.</li>
+<li><b>Quanto dura e cosa costa dopo?</b> Anni di garanzia, manutenzione, sostituzione dei vetri o dell'intonaco.</li>
+</ol></div>
+
+<div class="warn"><b>Stima, non consulenza.</b> Il risultato è una media nazionale per zona, non il tuo edificio: uno studio energetico o un tecnico abilitato può dare un numero per la tua casa. Il calcolo non include comfort, umidità, valore dell'immobile, aumento dei prezzi dell'energia né il costo del denaro.</div>
+
+<p><a href="#" data-link="video" target="_blank" rel="noopener">▶ Guarda il video con tutti i passaggi</a> · <a href="#" data-link="channel" target="_blank" rel="noopener">Canale Dati alla Mano</a></p>
+
+<h2>Fonti</h2>
+<ul class="src">
+<li>ENEA, <i>Rapporto annuale detrazioni fiscali 2026</i>: costi e risparmi dichiarati per zona (Ecobonus, lavori conclusi nel 2025; tab. 2.12, 2.16, 2.17).</li>
+<li>Conversione in energia finale del gas (×1,05): DM 26.06.2015 e DM 28.10.2025, fattore di energia primaria non rinnovabile.</li>
+<li>Prezzo del gas: Eurostat nrg_pc_202, Italia, 1° sem. 2026 (0,1137 €/kWh); ARERA, novembre 2026 (≈0,167 €/kWh, 10,70 kWh/Smc).</li>
+<li>Risparmio reale −30%: Sunikka-Blank M., Galvin R. (2012), <i>Building Research &amp; Information</i> 40(3), 260–273, DOI 10.1080/09613218.2012.690952.</li>
+<li>Zone climatiche: DPR 412/1993, allegato A (testo di legge, Normattiva). I comuni nati da fusioni dopo il 1993 non sono nella tabella: cerca il comune d'origine o scegli la zona a mano. Alcuni comuni hanno parti in zone diverse per altitudine (es. Trento, parte oltre 431 m: zona F). In dubbio, verifica sull'APE o sul sito del comune). Detrazioni: Agenzia delle Entrate, guida «Riqualificazione energetica» (2026).</li>
+<li>Durata: BBSR-Nutzungsdauertabelle (Germania), tramite Fertighaus.de (fonte secondaria, non verificata sull'originale).</li>
+</ul>
+</main>
+<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie, contatori né salvataggi.</div></footer>
+<script src="../assets/calc.js"></script>
+<script src="app.js"></script>
+<script src="../assets/config.js"></script>
+<script>document.querySelectorAll("[data-link]").forEach(function(a){var u=window.DAM_CONFIG[a.dataset.link==="video"?"VIDEO_URL":"CHANNEL_URL"];if(u)a.href=u;else a.removeAttribute("href")})</script>
+</body></html>
