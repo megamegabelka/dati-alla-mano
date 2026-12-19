@@ -23,12 +23,17 @@ table.t th{font-size:13px;color:var(--mut);font-weight:600}
 h2.sec{margin-top:44px;scroll-margin-top:12px}
 fieldset{border:0;padding:0;margin:0}
 .hide{display:none!important}
+.ichk{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:14px 0 4px;font-size:14px}
+.ichk input{width:auto;margin-top:4px;accent-color:var(--acc)}
+.ibtn{margin-top:14px;background:var(--acc);color:#101820;border:0;border-radius:8px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer}
+.ibtn:disabled{opacity:.6;cursor:wait}
+.imsg{margin-top:8px;font-size:14px}.imsg.bad{color:var(--bad)}
 </style>
 </head><body>
 <header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
 <main class="wrap">
 <h1>La bolletta di gas e luce: tre strumenti</h1>
-<p class="lead">Per chi ha ricevuto un conguaglio o una bolletta pesante. Ogni regola ha la sua fonte (ARERA). Niente cookie, niente contatori, niente dati salvati: i calcoli restano nel tuo browser.</p>
+<p class="lead">Per chi ha ricevuto un conguaglio o una bolletta pesante. Ogni regola ha la sua fonte (ARERA). Niente cookie e niente dati salvati: i calcoli restano nel tuo browser. Contiamo soltanto le visite, in forma anonima.</p>
 <nav class="nav" aria-label="Strumenti">
 <a href="#rata">La rateizzazione mi spetta?</a>
 <a href="#prescr">Ci sono importi prescritti?</a>
@@ -139,9 +144,22 @@ fieldset{border:0;padding:0;margin:0}
 
 <div class="warn"><b>Calcolo indicativo, non è consulenza legale.</b> Le regole sono quelle pubblicate da ARERA alla data di consultazione; i casi particolari (contratti, contatori, date al limite) vanno verificati con il venditore, con lo Sportello o con un'associazione dei consumatori.</div>
 
+<h2 class="sec" id="checklist">Ti è arrivata una bolletta che non capisci?</h2>
+<form class="card" id="fIscr" novalidate data-hash="40b55725b6c5118c609a8a642169dacf4efe60774723076a3988216c006edc80" data-consent="Y29uc2Vuc29fbmV3c2xldHRlcg==">
+  <p style="margin-top:0">Scarica gratis la checklist <b>«Come leggere la bolletta di luce e gas»</b>: 8 punti in due pagine, ogni regola con la sua fonte ARERA. Con la stessa iscrizione ricevi anche la newsletter di Dati alla Mano, una e-mail quando esce un nuovo video o un nuovo calcolatore. Puoi cancellarti quando vuoi, con un clic.</p>
+  <label for="iEmail">La tua e-mail</label>
+  <input id="iEmail" type="email" required autocomplete="email" placeholder="nome@esempio.it">
+  <label class="ichk"><input type="checkbox" required> <span>Voglio ricevere la checklist e la newsletter di Dati alla Mano. Ho letto l'<a href="../privacy/#newsletter">informativa privacy</a>.</span></label>
+  <button type="submit" class="ibtn">Mandami la checklist</button>
+  <div id="iMsg" class="imsg" role="status" aria-live="polite"></div>
+  <div class="hint">Ti mandiamo una e-mail per confermare l'iscrizione: dopo il clic scarichi subito la checklist. L'indirizzo lo riceve SendPulse, il servizio che usiamo per le e-mail; questa pagina non salva nulla nel tuo browser.</div>
+</form>
+
 <p><a href="#" data-link="video" target="_blank" rel="noopener">▶ Guarda il video con tutti i passaggi</a> · <a href="#" data-link="channel" target="_blank" rel="noopener">Canale Dati alla Mano</a></p>
 </main>
-<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie, contatori né salvataggi.</div></footer>
+<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie né salvataggi; le visite sono contate in forma anonima (Cloudflare Web Analytics). · <a href="../impressum/">Impressum</a> · <a href="../privacy/">Privacy</a> · <a href="../contatti/">Contatti</a></div></footer>
 <script src="../assets/config.js"></script>
 <script src="app.js"></script>
+<script src="../assets/iscrizione.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
