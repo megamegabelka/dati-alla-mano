@@ -8,7 +8,7 @@
     gas: "0,114 €/kWh: Eurostat nrg_pc_202, Italia, 1° semestre 2026 (0,1137). 0,167 €/kWh: ARERA, novembre 2026, ≈179 cent/Smc ÷ 10,70 kWh/Smc (tutela vulnerabili: non è il prezzo medio di mercato).",
     real: "Uno studio su 3.400 case tedesche: si consuma in media il 30% di calore in meno di quanto calcolato; il risparmio reale è quindi più basso (Sunikka-Blank &amp; Galvin 2012, Building Research &amp; Information 40(3), DOI 10.1080/09613218.2012.690952). È un valore medio, non una previsione per la tua casa.",
     ppm: "Spesa dichiarata ÷ superficie, Ecobonus 2025 (ENEA, Rapporto detrazioni 2026, tab. 2.12): finestre ≈883 €/m², cappotto ≈182 €/m², tetto ≈143 €/m². Medie nazionali, includono lavoro, ponteggi e IVA.",
-    ded: "Detrazione IRPEF in 10 quote annuali; 50% abitazione principale, 36% altre, anni 2025–2026 (Agenzia delle Entrate, guida «Riqualificazione energetica», 2026). Qui il costo è ridotto della quota, senza sconto per il valore del denaro."
+    ded: "Detrazione IRPEF in 10 quote annuali; 50% abitazione principale, 36% altre, anni 2025–2026 (Agenzia delle Entrate, guida «Riqualificazione energetica», 2026). Qui togliamo la detrazione dal costo, senza tener conto del valore del denaro."
   };
   var DEFAULT_PPM = D.AVG_EUR_M2;
 
@@ -83,8 +83,8 @@
     var worst = Math.max(r.gas[0].payback, r.gas[r.gas.length - 1].payback);
     var best = Math.min(r.gas[0].payback, r.gas[r.gas.length - 1].payback);
     var note = "";
-    if (work === "cappotto" && worst) note = best > 45 ? "Anche nel caso migliore il tempo di ripagamento supera la durata massima indicata (45 anni)." : best > 25 ? "Il tempo di ripagamento è nell'ordine della vita utile del cappotto (25–45 anni)." : "";
-    if (work === "finestre") note = best > 20 ? "Il vetrocamera dura di solito 10–20 anni: prima di ripagarsi potrebbe servire sostituirlo." : "";
+    if (work === "cappotto" && worst) note = best > 45 ? "Anche nel caso migliore gli anni per ripagarsi superano la durata massima indicata (45 anni)." : best > 25 ? "Gli anni per ripagarsi sono dello stesso ordine della vita utile del cappotto (25–45 anni)." : "";
+    if (work === "finestre") note = best > 20 ? "Il vetrocamera di solito dura 10–20 anni: potrebbe servire sostituirlo prima che si ripaghi." : "";
     $("lifeNote").innerHTML = note ? '<div class="warn">' + note + '</div>' : "";
   }
   document.getElementById("f").addEventListener("input", run);

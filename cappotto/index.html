@@ -1,14 +1,16 @@
 <!doctype html>
 <html lang="it"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cappotto e finestre: quando si ripagano? — Dati alla Mano</title>
-<meta name="description" content="Calcola risparmio all'anno e anni per ripagarsi di finestre, cappotto e isolamento del tetto, con i dati ENEA 2026.">
+<title>Finestre, cappotto e tetto: in quanti anni si ripagano? Calcolatore — Dati alla Mano</title>
+<meta name="description" content="Calcolatore gratuito: in quanti anni si ripagano finestre, cappotto e isolamento del tetto con il risparmio sul gas? Dati ENEA 2026, detrazioni 2025–2026, senza cookie.">
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://datialamano.com/cappotto/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Come scopro la mia zona climatica?", "acceptedAnswer": {"@type": "Answer", "text": "Cerca il tuo comune nel calcolatore: l'elenco viene dall'allegato A del DPR 412/1993. Alcuni comuni hanno una parte del territorio in un'altra zona per via dell'altitudine, e i comuni nati da fusioni dopo il 1993 non sono in tabella: in quel caso scegli la zona a mano, guardando l'APE o il sito del comune."}}, {"@type": "Question", "name": "Che detrazioni ci sono per finestre e cappotto?", "acceptedAnswer": {"@type": "Answer", "text": "Per le spese del 2025 e del 2026: 50% per l'abitazione principale e 36% per le altre, in dieci quote annuali, con un tetto di 60.000 € di detrazione per immobile. Per il 2027 la legge in vigore prevede 36% e 30%; il governo ha proposto di mantenere 50% e 36%, ma a dicembre 2026 è solo un progetto di bilancio. La detrazione riduce l'IRPEF: se l'imposta è bassa, non puoi recuperare tutta la quota. Cessione del credito e sconto in fattura per i lavori ordinari valgono solo per le spese fino al 2024. Dal 2025 le caldaie a gas, anche a condensazione, sono escluse; le pompe di calore no."}}, {"@type": "Question", "name": "Perché chi vende parla di 5–8 anni?", "acceptedAnswer": {"@type": "Answer", "text": "Perché mette insieme tre condizioni favorevoli: un prezzo basso, la detrazione del 50% e il gas caro. Con il nostro calcolo un cappotto a 50 €/m² si ripaga in 6–9 anni, a 120 €/m² in 14–20; con la detrazione del 50% si va da 3 a 10 anni. Con i 182 €/m² dichiarati in media a ENEA servono 21–31 anni, o circa 11–16 con la detrazione. Chiedi sempre il prezzo al metro quadro con ponteggi e finiture, e usa le quattro domande qui sopra."}}, {"@type": "Question", "name": "Conviene di più cambiare le finestre, fare il cappotto o isolare il tetto?", "acceptedAnswer": {"@type": "Answer", "text": "Secondo i dati ENEA, nelle zone fredde si ripaga prima il tetto: in zona E un kWh risparmiato costa 1,93 € con il tetto, 3,21 € con il cappotto e 4,33 € con le finestre. Con la detrazione del 50% e il gas tra 0,114 e 0,167 €/kWh, al Nord servono 6–9 anni per il tetto, 10–15 per il cappotto e 14–20 per le finestre. Al Sud quasi tutto supera i 30 anni, anche con la detrazione."}}, {"@type": "Question", "name": "Vivo in condominio: chi decide?", "acceptedAnswer": {"@type": "Answer", "text": "Le finestre di solito le decide il proprietario dell'appartamento, purché non cambi il decoro della facciata e rispetti il regolamento. La facciata è una parte comune: per il cappotto decide l'assemblea, con la maggioranza dei presenti e almeno 500 millesimi (333 in seconda convocazione), secondo gli articoli 1120 e 1136 del codice civile. Spese e detrazione si dividono in base ai millesimi (art. 1123)."}}]}</script>
 </head><body>
 <header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
 <main class="wrap">
 <h1>Cappotto e finestre: in quanti anni si ripagano?</h1>
-<p class="lead">Stima basata sui costi e sui risparmi dichiarati a ENEA nel 2025 per zona climatica, contro il prezzo del gas. Nessun dato viene salvato.</p>
+<p class="lead">In quanti anni si ripagano finestre nuove, cappotto o isolamento del tetto con il gas che risparmi? Il calcolatore stima la risposta per le case italiane riscaldate a gas, con i costi e i risparmi dichiarati a ENEA per zona climatica, il prezzo del gas di Eurostat e ARERA. È una media, non una previsione per la tua casa. Non salviamo nessun dato.</p>
 
 <form class="card" id="f" onsubmit="return false" autocomplete="off">
   <label for="q">1. Dove si trova la casa? <small class="hint">(cerca il comune)</small></label>
@@ -23,7 +25,7 @@
     </div>
     <div><label>Comune scelto</label><div id="comune" class="hint" style="padding:10px 0">—</div></div>
   </div>
-  <div class="hint" id="zhint">Non trovi il comune? Scegli la zona a mano. Per sapere la tua: tabella A del <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1993-08-26;412" target="_blank" rel="noopener">DPR 412/1993</a> (Normattiva) o l'attestato APE.</div>
+  <div class="hint" id="zhint">Non trovi il comune? Scegli la zona a mano. Per sapere qual è la tua: tabella A del <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1993-08-26;412" target="_blank" rel="noopener">DPR 412/1993</a> (Normattiva) o l'attestato APE.</div>
 
   <label>2. Che lavoro?</label>
   <div class="seg" id="work">
@@ -65,6 +67,18 @@
 </form>
 
 <div id="out" aria-live="polite"></div>
+<p class="hint" style="margin:8px 0 16px">Vuoi calcolare con i tuoi dati? <a href="il-tuo-conto/">Il tuo conto: dalla tua bolletta del gas →</a></p>
+
+<h2>Come calcoliamo</h2>
+<div class="card">
+<p>ENEA pubblica, per ogni lavoro e zona climatica, quanto è stato speso e quanti kWh si risparmiano all'anno (lavori Ecobonus conclusi nel 2025). Dividendo l'uno per l'altro si ottiene il costo di ogni kWh risparmiato in un anno. ENEA lo misura in energia primaria: per il gas lo portiamo all'energia che arriva in casa moltiplicando per 1,05. Il resto è aritmetica:</p>
+<ul>
+<li>kWh risparmiati all'anno = spesa ÷ (costo ENEA per kWh risparmiato × 1,05)</li>
+<li>euro risparmiati all'anno = kWh risparmiati × prezzo del gas</li>
+<li>anni per ripagarsi = spesa × (1 − detrazione) ÷ euro risparmiati all'anno</li>
+</ul>
+<p><b>Esempio.</b> Finestre a Bologna (zona E), 10.000 €, senza detrazione. Con il gas a 0,114 €/kWh si risparmiano circa 250 € l'anno e servono 40 anni; a 0,167 €/kWh circa 370 € e 27 anni. Per questo il risultato è sempre un intervallo.</p>
+</div>
 
 <h2>Quanto dura quello che compri?</h2>
 <div class="card" id="life"></div>
@@ -79,21 +93,51 @@
 
 <div class="warn"><b>Stima, non consulenza.</b> Il risultato è una media nazionale per zona, non il tuo edificio: uno studio energetico o un tecnico abilitato può dare un numero per la tua casa. Il calcolo non include comfort, umidità, valore dell'immobile, aumento dei prezzi dell'energia né il costo del denaro.</div>
 
+<h2>Cosa non sappiamo</h2>
+<div class="card"><ul>
+<li><b>Il risparmio ENEA è calcolato, non misurato in bolletta.</b> Per questo accanto al risultato «sulla carta» mostriamo uno scenario con il risparmio ridotto del 30%: è la media di uno studio su case tedesche, non un dato italiano.</li>
+<li><b>Ogni casa è diversa.</b> Contano le ore di riscaldamento, lo stato di partenza e il prezzo del tuo preventivo. Usiamo medie per zona.</li>
+<li><b>La durata.</b> Per l'Italia non abbiamo un dato citabile, e per il tetto non ne abbiamo nessuno (vedi «Quanto dura quello che compri?»).</li>
+<li><b>Il calcolo vale per il gas.</b> Con altri combustibili il coefficiente cambia. Nella zona A i lavori dichiarati sono troppo pochi e il calcolatore dice «dati insufficienti».</li>
+</ul></div>
+
+<h2>Domande frequenti</h2>
+<div class="card faq">
+<h3>Come scopro la mia zona climatica?</h3>
+<p>Cerca il tuo comune nel calcolatore: l'elenco viene dall'allegato A del DPR 412/1993. Alcuni comuni hanno una parte del territorio in un'altra zona per via dell'altitudine, e i comuni nati da fusioni dopo il 1993 non sono in tabella: in quel caso scegli la zona a mano, guardando l'APE o il sito del comune.</p>
+<h3>Che detrazioni ci sono per finestre e cappotto?</h3>
+<p>Per le spese del 2025 e del 2026: 50% per l'abitazione principale e 36% per le altre, in dieci quote annuali, con un tetto di 60.000 € di detrazione per immobile. Per il 2027 la legge in vigore prevede 36% e 30%; il governo ha proposto di mantenere 50% e 36%, ma a dicembre 2026 è solo un progetto di bilancio. La detrazione riduce l'IRPEF: se l'imposta è bassa, non puoi recuperare tutta la quota. Cessione del credito e sconto in fattura per i lavori ordinari valgono solo per le spese fino al 2024. Dal 2025 le caldaie a gas, anche a condensazione, sono escluse; le pompe di calore no.</p>
+<h3>Perché chi vende parla di 5–8 anni?</h3>
+<p>Perché mette insieme tre condizioni favorevoli: un prezzo basso, la detrazione del 50% e il gas caro. Con il nostro calcolo un cappotto a 50 €/m² si ripaga in 6–9 anni, a 120 €/m² in 14–20; con la detrazione del 50% si va da 3 a 10 anni. Con i 182 €/m² dichiarati in media a ENEA servono 21–31 anni, o circa 11–16 con la detrazione. Chiedi sempre il prezzo al metro quadro con ponteggi e finiture, e usa le quattro domande qui sopra.</p>
+<h3>Conviene di più cambiare le finestre, fare il cappotto o isolare il tetto?</h3>
+<p>Secondo i dati ENEA, nelle zone fredde si ripaga prima il tetto: in zona E un kWh risparmiato costa 1,93 € con il tetto, 3,21 € con il cappotto e 4,33 € con le finestre. Con la detrazione del 50% e il gas tra 0,114 e 0,167 €/kWh, al Nord servono 6–9 anni per il tetto, 10–15 per il cappotto e 14–20 per le finestre. Al Sud quasi tutto supera i 30 anni, anche con la detrazione.</p>
+<h3>Vivo in condominio: chi decide?</h3>
+<p>Le finestre di solito le decide il proprietario dell'appartamento, purché non cambi il decoro della facciata e rispetti il regolamento. La facciata è una parte comune: per il cappotto decide l'assemblea, con la maggioranza dei presenti e almeno 500 millesimi (333 in seconda convocazione), secondo gli articoli 1120 e 1136 del codice civile. Spese e detrazione si dividono in base ai millesimi (art. 1123).</p>
+</div>
+
+<h2>Il video</h2>
+<div id="video-box" class="card"><p class="hint">Il video con tutti i passaggi sarà qui dopo la pubblicazione.</p></div>
+<script>
+window.addEventListener("load",function(){var u=(window.DAM_CONFIG&&DAM_CONFIG.VIDEO_URL)||"",m=u.match(/(?:v=|youtu\.be\/)([\w-]{11})/);
+if(m){document.getElementById("video-box").innerHTML='<div style="position:relative;padding-top:56.25%"><iframe src="https://www.youtube-nocookie.com/embed/'+m[1]+'" title="Video Dati alla Mano" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';}});
+</script>
+
 <p><a href="#" data-link="video" target="_blank" rel="noopener">▶ Guarda il video con tutti i passaggi</a> · <a href="#" data-link="channel" target="_blank" rel="noopener">Canale Dati alla Mano</a></p>
 
-<h2>Fonti</h2>
+<h2>Da dove vengono i numeri</h2>
 <ul class="src">
-<li>ENEA, <i>Rapporto annuale detrazioni fiscali 2026</i>: costi e risparmi dichiarati per zona (Ecobonus, lavori conclusi nel 2025; tab. 2.12, 2.16, 2.17).</li>
+<li><a href="https://www.enea.it" rel="noopener">ENEA</a>, <i>Rapporto annuale detrazioni fiscali 2026</i>: costi e risparmi dichiarati per zona (Ecobonus, lavori conclusi nel 2025; tab. 2.12, 2.16, 2.17).</li>
 <li>Conversione in energia finale del gas (×1,05): DM 26.06.2015 e DM 28.10.2025, fattore di energia primaria non rinnovabile.</li>
-<li>Prezzo del gas: Eurostat nrg_pc_202, Italia, 1° sem. 2026 (0,1137 €/kWh); ARERA, novembre 2026 (≈0,167 €/kWh, 10,70 kWh/Smc).</li>
-<li>Risparmio reale −30%: Sunikka-Blank M., Galvin R. (2012), <i>Building Research &amp; Information</i> 40(3), 260–273, DOI 10.1080/09613218.2012.690952.</li>
-<li>Zone climatiche: DPR 412/1993, allegato A (testo di legge, Normattiva). I comuni nati da fusioni dopo il 1993 non sono nella tabella: cerca il comune d'origine o scegli la zona a mano. Alcuni comuni hanno parti in zone diverse per altitudine (es. Trento, parte oltre 431 m: zona F). In dubbio, verifica sull'APE o sul sito del comune). Detrazioni: Agenzia delle Entrate, guida «Riqualificazione energetica» (2026).</li>
+<li>Prezzo del gas: <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_202" rel="noopener">Eurostat nrg_pc_202</a>, Italia, 1° sem. 2026 (0,1137 €/kWh); <a href="https://www.arera.it" rel="noopener">ARERA</a>, novembre 2026 (≈0,167 €/kWh, 10,70 kWh/Smc).</li>
+<li>Risparmio reale −30%: Sunikka-Blank M., Galvin R. (2012), <i>Building Research &amp; Information</i> 40(3), 260–273, <a href="https://doi.org/10.1080/09613218.2012.690952" rel="noopener">DOI 10.1080/09613218.2012.690952</a>.</li>
+<li>Zone climatiche: DPR 412/1993, allegato A (testo di legge, <a href="https://www.normattiva.it" rel="noopener">Normattiva</a>). I comuni nati da fusioni dopo il 1993 non sono nella tabella: cerca il comune d'origine o scegli la zona a mano. Alcuni comuni hanno parti in zone diverse a causa dell'altitudine (es. Trento, parte oltre 431 m: zona F). In dubbio, verifica sull'APE o sul sito del comune. Detrazioni: Agenzia delle Entrate, guida «Riqualificazione energetica» (2026), e <a href="https://ance.it/wp-content/uploads/allegati/Vademecum_Ecobonus_ott_26.pdf" rel="noopener">Vademecum ENEA Ecobonus</a> del 23.09.2026.</li>
 <li>Durata: BBSR-Nutzungsdauertabelle (Germania), tramite Fertighaus.de (fonte secondaria, non verificata sull'originale).</li>
 </ul>
 </main>
-<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie, contatori né salvataggi.</div></footer>
+<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie né salvataggi; le visite sono contate in forma anonima (Cloudflare Web Analytics). · <a href="../impressum/">Impressum</a> · <a href="../privacy/">Privacy</a> · <a href="../contatti/">Contatti</a></div></footer>
 <script src="../assets/calc.js"></script>
 <script src="app.js"></script>
 <script src="../assets/config.js"></script>
 <script>document.querySelectorAll("[data-link]").forEach(function(a){var u=window.DAM_CONFIG[a.dataset.link==="video"?"VIDEO_URL":"CHANNEL_URL"];if(u)a.href=u;else a.removeAttribute("href")})</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
