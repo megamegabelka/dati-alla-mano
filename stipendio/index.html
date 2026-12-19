@@ -3,6 +3,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Media o mediana: dove ti trovi? — Dati alla Mano</title>
 <meta name="description" content="Dove ti collochi tra gli stipendi italiani? Confronta il tuo stipendio lordo con mediana e media (Eurostat SES 2022) e il reddito della tua famiglia con la mediana ISTAT. Nessun dato salvato.">
+<link rel="canonical" href="https://datialamano.com/stipendio/">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Media o mediana: dove ti trovi? — Dati alla Mano">
+<meta property="og:description" content="Confronta il tuo stipendio lordo con mediana e media (Eurostat SES 2022) e il reddito della tua famiglia con la mediana ISTAT. Nessun dato salvato.">
+<meta property="og:url" content="https://datialamano.com/stipendio/">
 <link rel="stylesheet" href="../assets/style.css">
 <style>
 .nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
@@ -12,15 +17,16 @@
 table.t{width:100%;border-collapse:collapse;margin-top:10px}
 table.t td,table.t th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right}
 table.t td:first-child,table.t th:first-child{text-align:left}
+table.t td:last-child{white-space:nowrap;padding-left:10px}
 table.t th{font-size:13px;color:var(--mut);font-weight:600}
 h2.sec{margin-top:44px;scroll-margin-top:12px}
 .lordo{display:inline-block;font-family:Anton,Impact,sans-serif;letter-spacing:.03em;font-size:22px;color:var(--acc);border:2px solid var(--acc);border-radius:8px;padding:2px 12px;margin:6px 0 4px}
-.scale{position:relative;height:110px;margin:30px 6px 6px}
+.scale{position:relative;height:130px;margin:30px 6px 6px}
 .scale .track{position:absolute;left:0;right:0;top:34px;height:8px;border-radius:4px;background:linear-gradient(90deg,#22303c,#3a5068)}
 .scale .mk{position:absolute;top:26px;transform:translateX(-50%);text-align:center;font-size:11px;color:var(--mut);line-height:1.2}
 .scale .mk i{display:block;width:2px;height:24px;background:var(--mut);margin:0 auto 2px}
 .scale .mk span{display:block;position:absolute;top:28px;left:50%;transform:translateX(-50%);white-space:nowrap}
-.scale .mk.mean i{background:var(--blue)}.scale .mk.mean span{top:48px;color:var(--blue)}
+.scale .mk.mean i{background:var(--blue)}.scale .mk.mean span{top:62px;color:var(--blue)}
 .scale .you{position:absolute;top:-6px;transform:translateX(-50%);text-align:center;font-size:12px;color:var(--acc);font-weight:700;line-height:1.15}
 .scale .you:after{content:"";display:block;width:3px;height:46px;background:var(--acc);margin:2px auto 0}
 .scale .you span{display:block;white-space:nowrap}
@@ -31,7 +37,7 @@ ol.q li{margin:10px 0}
 <header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
 <main class="wrap">
 <h1>Media o mediana: dove ti trovi?</h1>
-<p class="lead">Per chi ha sentito «lo stipendio medio in Italia è…» e si è chiesto se vale anche per lui. Ogni numero ha la sua fonte. Niente cookie, niente contatori, niente dati salvati: i calcoli restano nel tuo browser.</p>
+<p class="lead">Per chi ha sentito «lo stipendio medio in Italia è…» e si è chiesto se vale anche per lui. Ogni numero ha la sua fonte. Niente cookie e niente dati salvati: i calcoli restano nel tuo browser. Contiamo soltanto le visite, in forma anonima.</p>
 <nav class="nav" aria-label="Strumenti">
 <a href="#dove">Dove mi trovo? (stipendio lordo)</a>
 <a href="#famiglia">Reddito della famiglia</a>
@@ -85,7 +91,7 @@ ol.q li{margin:10px 0}
   <li><b>Di chi?</b> Tutti i lavoratori o solo il tempo pieno? Solo il settore privato (come INPS)? Chi presenta la dichiarazione dei redditi (MEF)? Le famiglie (ISTAT)? Sono popolazioni diverse: per questo in Italia circolano più «stipendi medi» diversi, e nessuno è sbagliato.</li>
   <li><b>Lordo o netto, all'ora o all'anno?</b> Il lordo è prima di tasse e contributi, il netto è quello che arriva sul conto. L'ora, il mese e l'anno non si confrontano tra loro. E «per famiglia» non è «per persona».</li>
 </ol>
-<div class="warn">Questo non vuol dire che «la media menta»: serve per le tasse e per i totali. Serve solo sapere quale numero stai leggendo.</div>
+<div class="warn">Non significa che la media sia sbagliata: serve per le tasse e per i totali. Basta sapere quale numero stai leggendo.</div>
 
 <p style="margin:26px 0"><a class="card" data-link="video" style="display:block;text-decoration:none;color:var(--tx)"><span class="tag">Video 22</span> <b>Guarda il video</b> — perché media e mediana raccontano storie diverse</a></p>
 
@@ -97,7 +103,8 @@ ol.q li{margin:10px 0}
 </ul>
 <p class="hint">Che cosa non c'è: la posizione esatta in classifica (i dati danno solo D1, mediana e D9 per il lordo mensile, e la sola mediana per i tipi di famiglia) e un confronto tra stipendio netto singolo e dati lordi.</p>
 </main>
-<footer><div class="wrap">Dati alla Mano · <a href="#" data-link="channel">canale YouTube</a> · Strumenti informativi, non consulenza.</div></footer>
+<footer><div class="wrap">Dati alla Mano · <a href="#" data-link="channel">canale YouTube</a> · Strumenti informativi, non consulenza. · <a href="../impressum/">Impressum</a> · <a href="../privacy/">Privacy</a> · <a href="../contatti/">Contatti</a></div></footer>
 <script src="../assets/config.js"></script>
 <script src="app.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>

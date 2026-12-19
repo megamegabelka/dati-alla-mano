@@ -72,7 +72,7 @@
     var s = r.s, h = '';
     h += '<div class="card"><div class="res real"><h3>LORDO, non netto — dove ti trovi</h3>';
     if (r.pctRounded != null) h += '<div class="big">circa ' + r.pctRounded + ' su 100 <small>guadagnano meno di te (stima)</small></div>' +
-      '<div class="sub">' + (r.band === "basso" ? "Sei sotto la mediana, ma sopra il 10% più basso." : "Sei sopra la mediana (e fino al 10% più alto).") + '</div>';
+      '<div class="sub">' + (r.band === "basso" ? "Sei sotto la mediana, ma non nel 10% più basso." : "Sei sopra la mediana, ma non nel 10% più alto.") + '</div>';
     else h += '<div class="big">' + (r.band === "sotto" ? "sotto il 10% più basso" : "nel 10% più alto") + '</div><div class="sub">' + BANDTXT[r.band] + '</div>';
     h += '</div>';
     // scala
