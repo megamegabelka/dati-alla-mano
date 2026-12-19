@@ -54,3 +54,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;colo
 .faq h3{margin:16px 0 4px;font-size:16px;color:var(--tx)}
 .faq h3:first-child{margin-top:0}
 .faq p{margin:0 0 6px}
+/* modulo iscrizione (checklist + newsletter) */
+.ichk{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:14px 0 4px;font-size:14px}
+.ichk input{width:auto;margin-top:4px;accent-color:var(--acc)}
+.ibtn{margin-top:14px;background:var(--acc);color:#101820;border:0;border-radius:8px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer}
+.ibtn:disabled{opacity:.6;cursor:wait}
+.imsg{margin-top:8px;font-size:14px}.imsg.bad{color:var(--bad)}
