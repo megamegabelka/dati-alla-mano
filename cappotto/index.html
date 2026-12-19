@@ -93,6 +93,17 @@
 
 <div class="warn"><b>Stima, non consulenza.</b> Il risultato è una media nazionale per zona, non il tuo edificio: uno studio energetico o un tecnico abilitato può dare un numero per la tua casa. Il calcolo non include comfort, umidità, valore dell'immobile, aumento dei prezzi dell'energia né il costo del denaro.</div>
 
+<h2 id="checklist">Stai per firmare un preventivo?</h2>
+<form class="card" id="fIscr" novalidate data-hash="40b55725b6c5118c609a8a642169dacf4efe60774723076a3988216c006edc80" data-consent="Y29uc2Vuc29fbmV3c2xldHRlcg==">
+  <p style="margin-top:0">Scarica gratis la checklist <b>«Prima di firmare il preventivo»</b>: finestre, cappotto e tetto, 10 cose da controllare, ogni regola con la sua fonte (Agenzia delle Entrate, ENEA). Con la stessa iscrizione ricevi anche la newsletter di Dati alla Mano, una e-mail quando esce un nuovo video o un nuovo calcolatore. Puoi cancellarti quando vuoi, con un clic.</p>
+  <label for="iEmail">La tua e-mail</label>
+  <input id="iEmail" type="email" required autocomplete="email" placeholder="nome@esempio.it">
+  <label class="ichk"><input type="checkbox" required> <span>Voglio ricevere la checklist e la newsletter di Dati alla Mano. Ho letto l'<a href="../privacy/#newsletter">informativa privacy</a>.</span></label>
+  <button type="submit" class="ibtn">Mandami la checklist</button>
+  <div id="iMsg" class="imsg" role="status" aria-live="polite"></div>
+  <div class="hint">Ti mandiamo una e-mail per confermare l'iscrizione: dopo il clic scarichi subito la checklist. L'indirizzo lo riceve SendPulse, il servizio che usiamo per le e-mail; questa pagina non salva nulla nel tuo browser.</div>
+</form>
+
 <h2>Cosa non sappiamo</h2>
 <div class="card"><ul>
 <li><b>Il risparmio ENEA è calcolato, non misurato in bolletta.</b> Per questo accanto al risultato «sulla carta» mostriamo uno scenario con il risparmio ridotto del 30%: è la media di uno studio su case tedesche, non un dato italiano.</li>
@@ -138,6 +149,7 @@ if(m){document.getElementById("video-box").innerHTML='<div style="position:relat
 <script src="../assets/calc.js"></script>
 <script src="app.js"></script>
 <script src="../assets/config.js"></script>
+<script src="../assets/iscrizione.js"></script>
 <script>document.querySelectorAll("[data-link]").forEach(function(a){var u=window.DAM_CONFIG[a.dataset.link==="video"?"VIDEO_URL":"CHANNEL_URL"];if(u)a.href=u;else a.removeAttribute("href")})</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
