@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quanto ti fa risparmiare l'isolamento? Calcola dalla tua bolletta del gas — Dati alla Mano</title>
+<meta name="description" content="Calcolatore gratuito: inserisci consumo di gas, prezzo, spesa dei lavori e risparmio atteso, e scopri in quanti anni si ripagano finestre, cappotto o tetto. Senza cookie.">
+<link rel="canonical" href="https://datialamano.com/cappotto/il-tuo-conto/">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dove trovo il consumo di gas in Smc?", "acceptedAnswer": {"@type": "Answer", "text": "In bolletta, nella parte che riassume i consumi, oppure nel riepilogo annuale del fornitore. Somma gli Smc fatturati negli ultimi dodici mesi. Per il prezzo, dividi il totale pagato (con tasse e trasporto) per gli stessi Smc."}}, {"@type": "Question", "name": "Quanta parte del gas posso risparmiare?", "acceptedAnswer": {"@type": "Answer", "text": "Dipende dalla tua casa: da quanto è disperdente oggi, da quali lavori fai e da come usi il riscaldamento. Un numero affidabile lo dà un tecnico abilitato con l'APE o con un audit energetico. Noi non lo stimiamo: se non lo hai, prova 10, 20 e 30% per vedere come cambia il risultato."}}, {"@type": "Question", "name": "Perché mostrate anche lo scenario con il risparmio ridotto del 30%?", "acceptedAnswer": {"@type": "Answer", "text": "Perché il risparmio calcolato sulla carta di solito è più alto di quello che poi si vede in bolletta. Lo studio di Sunikka-Blank e Galvin (2012) sulle case tedesche ha trovato in media un consumo reale più basso del 30% rispetto al calcolo. È un dato tedesco, non italiano, ma ci dà un ordine di grandezza prudente."}}, {"@type": "Question", "name": "Che detrazione devo scegliere?", "acceptedAnswer": {"@type": "Answer", "text": "Per le spese del 2025 e del 2026 la detrazione è del 50% per l'abitazione principale e del 36% per le altre abitazioni, in dieci quote annuali. Se non sei sicuro di averne diritto, scegli «Nessuna» e vedrai il caso peggiore. I dettagli sono nelle domande frequenti del calcolatore principale."}}, {"@type": "Question", "name": "Che differenza c'è con il calcolatore ENEA?", "acceptedAnswer": {"@type": "Answer", "text": "Il calcolatore principale usa medie per zona climatica, ricavate dai lavori dichiarati a ENEA, quando non sai ancora quanto risparmieresti. Questo parte invece dai tuoi consumi e dal risparmio che ti indica un tecnico. Se hai quel numero, questo è più vicino alla tua casa; se no, il primo ti dà un ordine di grandezza."}}]}</script>
+</head><body>
+<header class="site"><div class="wrap"><a href="../../">● DATI ALLA <b>MANO</b></a></div></header>
+<main class="wrap">
+<h1>Il tuo conto: in quanti anni si ripagano i lavori?</h1>
+<p class="lead">Qui i numeri sono i tuoi: il gas che consumi, quanto lo paghi, quanto costano i lavori e quanto pensi di risparmiare. Il calcolatore fa solo il conto. Nessun dato viene salvato. Se vuoi una media per zona climatica, usa il <a href="../">calcolatore con i dati ENEA</a>.</p>
+
+<form class="card" id="f" onsubmit="return false" autocomplete="off">
+  <div class="row">
+    <div><label for="smc">1. Gas consumato in un anno (Smc)</label><input id="smc" type="number" inputmode="decimal" min="0" step="1" value="1100"><div class="hint">Lo trovi in bolletta o nel riepilogo annuale. 1100 è solo un esempio.</div></div>
+    <div><label for="pr">2. Prezzo del gas (€ per Smc)</label><input id="pr" type="number" inputmode="decimal" min="0" step="0.01" value="1.20"><div class="hint">Prezzo totale con tasse e trasporto, diviso per gli Smc fatturati.</div></div>
+  </div>
+  <div class="row">
+    <div><label for="sp">3. Spesa dei lavori (€)</label><input id="sp" type="number" inputmode="decimal" min="0" step="100" value="10000"></div>
+    <div><label for="de">4. Detrazione fiscale</label><select id="de"><option value="0">Nessuna</option><option value="0.36">36% (altre abitazioni)</option><option value="0.5">50% (abitazione principale)</option></select></div>
+  </div>
+  <label for="sh">5. Quanta parte del gas pensi di risparmiare? <b id="shv">20</b>%</label>
+  <input id="sh" type="range" min="1" max="60" value="20">
+  <div class="hint">Questo numero lo dà un tecnico: l'APE o un audit energetico della tua casa. Se non ce l'hai, prova 10, 20 e 30% e guarda come cambia il risultato: sono esempi, non dati del canale.</div>
+</form>
+
+<div id="out" aria-live="polite"></div>
+
+<h2>Come calcoliamo</h2>
+<div class="card"><ul>
+<li>spesa annua per il gas = Smc consumati × prezzo per Smc</li>
+<li>risparmio all'anno = spesa annua × quota che pensi di risparmiare</li>
+<li>anni per ripagarsi = spesa dei lavori × (1 − detrazione) ÷ risparmio all'anno</li>
+</ul>
+<p>Lo scenario «−30%» riduce il risparmio di un 30%, perché i risparmi calcolati sulla carta tendono a essere più alti di quelli reali (Sunikka-Blank M., Galvin R., 2012, <i>Building Research &amp; Information</i> 40(3), 260–273). Il risultato non include comfort, umidità, valore della casa, aumenti del prezzo dell'energia né il costo del denaro.</p></div>
+
+<h2>Domande frequenti</h2>
+<div class="card faq">
+<h3>Dove trovo il consumo di gas in Smc?</h3>
+<p>In bolletta, nella parte che riassume i consumi, oppure nel riepilogo annuale del fornitore. Somma gli Smc fatturati negli ultimi dodici mesi. Per il prezzo, dividi il totale pagato (con tasse e trasporto) per gli stessi Smc.</p>
+<h3>Quanta parte del gas posso risparmiare?</h3>
+<p>Dipende dalla tua casa: da quanto è disperdente oggi, da quali lavori fai e da come usi il riscaldamento. Un numero affidabile lo dà un tecnico abilitato con l'APE o con un audit energetico. Noi non lo stimiamo: se non lo hai, prova 10, 20 e 30% per vedere come cambia il risultato.</p>
+<h3>Perché mostrate anche lo scenario con il risparmio ridotto del 30%?</h3>
+<p>Perché il risparmio calcolato sulla carta di solito è più alto di quello che poi si vede in bolletta. Lo studio di Sunikka-Blank e Galvin (2012) sulle case tedesche ha trovato in media un consumo reale più basso del 30% rispetto al calcolo. È un dato tedesco, non italiano, ma ci dà un ordine di grandezza prudente.</p>
+<h3>Che detrazione devo scegliere?</h3>
+<p>Per le spese del 2025 e del 2026 la detrazione è del 50% per l'abitazione principale e del 36% per le altre abitazioni, in dieci quote annuali. Se non sei sicuro di averne diritto, scegli «Nessuna» e vedrai il caso peggiore. I dettagli sono nelle domande frequenti del calcolatore principale.</p>
+<h3>Che differenza c'è con il calcolatore ENEA?</h3>
+<p>Il calcolatore principale usa medie per zona climatica, ricavate dai lavori dichiarati a ENEA, quando non sai ancora quanto risparmieresti. Questo parte invece dai tuoi consumi e dal risparmio che ti indica un tecnico. Se hai quel numero, questo è più vicino alla tua casa; se no, il primo ti dà un ordine di grandezza.</p>
+</div>
+
+<div class="warn"><b>Stima, non consulenza.</b> Il conto è giusto solo quanto lo sono i numeri che inserisci, soprattutto la quota di risparmio. Per un numero affidabile sulla tua casa serve un tecnico abilitato.</div>
+
+<p><a href="../">← Calcolatore con i dati ENEA per zona climatica</a></p>
+</main>
+<footer><div class="wrap">Dati alla Mano · Ogni numero ha una fonte · Questa pagina non usa cookie né salvataggi; le visite sono contate in forma anonima (Cloudflare Web Analytics). · <a href="../../impressum/">Impressum</a> · <a href="../../privacy/">Privacy</a> · <a href="../../contatti/">Contatti</a></div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function v(i){var x=parseFloat(String($(i).value).replace(",","."));return isFinite(x)?x:0}
+function n(x,d){return x.toLocaleString("it-IT",{maximumFractionDigits:d||0})}
+function yrs(c,s){return s>0?c/s:Infinity}
+function fy(y){return isFinite(y)?(y<10?n(y,1):n(y,0))+" anni":"—"}
+function run(){
+  var smc=v("smc"),p=v("pr"),sp=v("sp"),d=v("de"),sh=v("sh")/100;
+  $("shv").textContent=Math.round(sh*100);
+  var bill=smc*p,net=sp*(1-d),save=bill*sh,real=save*0.7,o=$("out");
+  if(!(smc>0&&p>0&&sp>0)){o.innerHTML='<div class="warn">Inserisci consumo, prezzo e spesa dei lavori per vedere il risultato.</div>';return}
+  var h='<div class="results"><div class="card res"><h3>Sulla carta</h3><div class="big">'+n(save)+' <small>€ all\'anno</small></div><div class="big" style="margin-top:6px">'+fy(yrs(net,save))+'</div></div>'+
+  '<div class="card res real"><h3>Con il risparmio ridotto del 30%</h3><div class="big">'+n(real)+' <small>€ all\'anno</small></div><div class="big" style="margin-top:6px">'+fy(yrs(net,real))+'</div></div></div>';
+  h+='<div class="hint">Spesa annua per il gas: '+n(bill)+' €. Spesa dei lavori dopo la detrazione: '+n(net)+' €.</div>';
+  h+='<div class="card"><b>E se il risparmio fosse diverso?</b><table style="width:100%;margin-top:8px"><tr><th align="left">Risparmio sul gas</th><th align="left">€ all\'anno</th><th align="left">Anni (sulla carta)</th></tr>';
+  [10,20,30].forEach(function(q){var s=bill*q/100;h+='<tr><td>'+q+'%</td><td>'+n(s)+'</td><td>'+fy(yrs(net,s))+'</td></tr>'});
+  h+='</table></div>';
+  if(sh>=0.6)h='<div class="warn">Un risparmio del 60% o più del gas è molto raro: controlla il numero con un tecnico.</div>'+h;
+  o.innerHTML=h;
+}
+document.getElementById("f").addEventListener("input",run);run();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
