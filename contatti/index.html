@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contatti — Dati alla Mano</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
+<main class="wrap">
+<h1>Contatti</h1>
+<p class="lead">Hai trovato un errore, hai una domanda o un'idea per un calcolatore? Scrivici: rispondiamo di regola entro 2 giorni lavorativi.</p>
+<form class="card" id="cf" action="https://formspree.io/f/xaejdzqq" method="POST">
+  <label for="nome">Nome (facoltativo)</label>
+  <input id="nome" name="name" type="text" autocomplete="name">
+  <label for="mail">La tua e-mail (per ricevere la risposta)</label>
+  <input id="mail" name="email" type="email" required autocomplete="email">
+  <label for="msg">Messaggio</label>
+  <textarea id="msg" name="message" rows="6" required style="width:100%;background:#0c1319;color:var(--tx);border:1px solid #2c3d4c;border-radius:8px;padding:10px 12px;font:inherit"></textarea>
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+  <div class="hint" style="margin:10px 0">Inviando il modulo accetti che i dati inseriti siano usati solo per risponderti, come spiegato nell'<a href="../privacy/">informativa privacy</a>.</div>
+  <button type="submit" id="send" style="background:var(--acc);color:#101820;border:0;border-radius:8px;padding:11px 22px;font:600 16px system-ui;cursor:pointer">Invia</button>
+  <div id="st" role="status" style="margin-top:12px"></div>
+</form>
+<p class="hint">Preferisci scrivere direttamente? <a href="mailto:info@datialamano.com">info@datialamano.com</a></p>
+</main>
+<footer><div class="wrap">Dati alla Mano · <a href="../impressum/">Impressum</a> · <a href="../privacy/">Privacy</a> · <a href="./">Contatti</a></div></footer>
+<script>
+document.getElementById("cf").addEventListener("submit",function(e){
+  e.preventDefault();var f=e.target,st=document.getElementById("st"),b=document.getElementById("send");
+  b.disabled=true;st.textContent="Invio in corso…";
+  fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(function(r){
+    if(r.ok){f.reset();st.textContent="Grazie! Il messaggio è partito, ti risponderemo presto.";}
+    else{st.textContent="Invio non riuscito. Riprova o scrivi a info@datialamano.com.";}
+    b.disabled=false;
+  }).catch(function(){st.textContent="Invio non riuscito. Riprova o scrivi a info@datialamano.com.";b.disabled=false;});
+});
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
