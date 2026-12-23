@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Affitto o acquisto? — Dati alla Mano</title>
+<meta name="description" content="Affittare o comprare la stessa casa: da che anno passa avanti chi compra e quanto calo dei prezzi può reggere. Con le fonti, nessun dato salvato.">
+<link rel="canonical" href="https://datialamano.com/affitto/">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Affitto o acquisto? — Dati alla Mano">
+<meta property="og:description" content="Stessa casa, due strade: da che anno passa avanti chi compra e quanto calo dei prezzi può reggere. Nessun dato salvato.">
+<meta property="og:url" content="https://datialamano.com/affitto/">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.verdetto{border-color:var(--acc)}
+.verdetto .big{font-size:clamp(24px,6.5vw,34px)}
+.riga2{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.diff{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+details.more{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+details.more>summary{cursor:pointer;color:var(--blue);font-weight:600}
+input[type=range]{padding:0;accent-color:var(--acc);background:none;border:0}
+input[aria-invalid=true]{border-color:var(--bad)}
+.btn2{margin-top:16px;background:none;color:var(--mut);border:1px solid #2c3d4c;border-radius:8px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+.btn2:hover{border-color:var(--acc);color:var(--tx)}
+.quattro{border-color:var(--acc)}
+.quattro ol{margin:8px 0 0;padding-left:22px}
+.quattro li{margin:12px 0;font-weight:600}
+.quattro li span{display:block;font-weight:400;color:var(--acc)}
+ol.steps{padding-left:20px;margin:8px 0}
+ol.steps li{margin:6px 0}
+</style>
+</head><body>
+<header class="site"><div class="wrap"><a href="../">● DATI ALLA <b>MANO</b></a></div></header>
+<main class="wrap">
+<h1>Affitto o acquisto?</h1>
+<p class="lead">La stessa casa, due strade: comprarla, oppure viverci in affitto e investire i soldi che restano. Scrivi prezzo, affitto e quanti anni resterai. I calcoli restano nel tuo browser: niente cookie e niente dati salvati, contiamo solo le visite, in forma anonima.</p>
+
+<form class="card" id="f" onsubmit="return false" autocomplete="off">
+  <p class="hint" style="margin:0">Trovi già compilato l'esempio di Irene e Matteo, i due vicini del video (Bologna, 70 m²). Sostituiscilo con i tuoi numeri.</p>
+  <div class="row">
+    <div><label for="prezzo">Prezzo della casa, €</label><input id="prezzo" type="text" inputmode="decimal"></div>
+    <div><label for="affitto">Affitto della stessa casa, € al mese</label><input id="affitto" type="text" inputmode="decimal"></div>
+  </div>
+  <label for="anni">Quanti anni resterai qui?</label>
+  <input id="anni" type="text" inputmode="numeric" maxlength="2">
+  <div class="row">
+    <div><label for="anticipo">Anticipo, %</label><input id="anticipo" type="text" inputmode="decimal"></div>
+    <div><label for="tasso">Tasso fisso del mutuo, %</label><input id="tasso" type="text" inputmode="decimal"><div class="hint">Metti quello dell'offerta della tua banca.</div></div>
+  </div>
+
+  <details class="more"><summary>Altre ipotesi (puoi lasciarle così)</summary>
+    <label for="crescita">Prezzi delle case, oltre l'inflazione: <b id="crescitaOut"></b> l'anno</label>
+    <input id="crescita" type="range" min="-3" max="2" step="0.5">
+    <div class="hint">Non è una previsione: a zero, i prezzi salgono quanto l'inflazione. Il «margine» non dipende da questo cursore: calcola da solo quanto calo puoi reggere.</div>
+    <div class="row">
+      <div><label for="mq">Superficie, m²</label><input id="mq" type="text" inputmode="decimal"></div>
+      <div><label for="durata">Durata del mutuo, anni</label><input id="durata" type="text" inputmode="numeric"></div>
+    </div>
+    <div class="row">
+      <div><label for="inflazione">Inflazione, % l'anno</label><input id="inflazione" type="text" inputmode="decimal"><div class="hint">Vale anche per l'affitto e le spese.</div></div>
+      <div><label for="rendimento">Rendimento dei soldi di chi è in affitto, % l'anno</label><input id="rendimento" type="text" inputmode="decimal"><div class="hint">BTP a 10 anni, media 2025, al netto delle tasse. Non è un consiglio su dove investire.</div></div>
+    </div>
+    <div class="row">
+      <div><label for="lavori">Lavori del proprietario, € al m² l'anno</label><input id="lavori" type="text" inputmode="decimal"></div>
+      <div><label for="assicurazione">Assicurazione casa, € l'anno</label><input id="assicurazione" type="text" inputmode="decimal"></div>
+    </div>
+    <div class="row">
+      <div><label for="notaio">Notaio, €</label><input id="notaio" type="text" inputmode="decimal"></div>
+      <div><label for="agenzia">Agenzia, % + IVA</label><input id="agenzia" type="text" inputmode="decimal"><div class="hint">Si paga quando compri e quando rivendi.</div></div>
+    </div>
+    <p class="hint">Il resto è fisso: imposte «prima casa» (registro 2% su un valore catastale stimato al 38% del prezzo, almeno 1.000 €), banca 1.000 € più imposta sostitutiva 0,25%, detrazione del 19%, sanzione se rivendi prima di 5 anni senza ricomprare. Per chi è in affitto: deposito di 3 mesi, agenzia 1 mese più IVA, un trasloco ogni 8 anni (1.500 €). Le spese condominiali ordinarie le paghi in entrambi i casi, quindi non le contiamo.</p>
+  </details>
+  <button type="button" class="btn2" id="reset">Torna all'esempio</button>
+</form>
+
+<div id="out" aria-live="polite"></div>
+<div class="warn">È un confronto, non una previsione né un consiglio.</div>
+
+<h2>Dove trovo prezzo e affitto?</h2>
+<div class="card">
+  <p style="margin-top:0">Nella <a href="https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm" target="_blank" rel="noopener">banca dati OMI dell'Agenzia delle Entrate</a>. È gratis e non serve lo SPID.</p>
+  <ol class="steps">
+    <li>Scegli provincia, comune e zona.</li>
+    <li>Cerca la riga del tuo tipo di casa (per esempio «Abitazioni civili»), stato «Normale».</li>
+    <li><b>Prezzo:</b> prendi la metà tra Min e Max dei «Valori Compravendita» (€/m²) e moltiplica per i metri quadri.</li>
+    <li><b>Affitto:</b> fai lo stesso con i «Valori Locazione» (€/m² al mese).</li>
+  </ol>
+  <div class="hint">Sono indicazioni di larga massima per una zona, non il prezzo della tua casa. Se hai già un prezzo o un affitto veri, usa quelli.</div>
+</div>
+
+<div class="card quattro" id="domande">
+  <span class="tag">Fai uno screenshot</span>
+  <h2 style="margin:4px 0 0">4 domande prima di firmare</h2>
+  <ol>
+    <li>Quanti anni resterò qui? <span id="q1"></span></li>
+    <li>Quanti anni di affitto ci sono nel prezzo? <span id="q2"></span></li>
+    <li>Quale calo dei prezzi reggo? <span id="q3"></span></li>
+    <li>Quanto mi resta dopo anticipo e spese? <span id="q4"></span></li>
+  </ol>
+  <div class="hint">datialamano.com/affitto</div>
+</div>
+
+<h2>Che cosa il calcolo non vede</h2>
+<div class="card">
+  <ul style="margin:0;padding-left:20px">
+    <li>perdere il lavoro, separarsi o dover partire prima del previsto;</li>
+    <li>il proprietario che non rinnova il contratto;</li>
+    <li>la banca che non concede il mutuo;</li>
+    <li>i difetti della casa che scegli e i lavori grossi fuori programma;</li>
+    <li>quanto vale per te avere casa tua, o poter andare via quando vuoi.</li>
+  </ul>
+</div>
+
+<p id="videoBox" hidden style="margin:26px 0"><a class="card" data-link="video" style="display:block;text-decoration:none;color:var(--tx)"><span class="tag">Video 28</span> <b>Guarda il video</b> — il video da cui nasce questo calcolo</a></p>
+
+<h2 id="fonti">Fonti</h2>
+<ul class="src">
+<li>Agenzia delle Entrate, Osservatorio del Mercato Immobiliare, quotazioni del I semestre 2026: prezzi e affitti dell'esempio e confronto tra Roma e Milano (mediana delle zone, elaborazione nostra). <a href="https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm">link</a></li>
+<li>Banca centrale europea, statistiche sui tassi: mutui per la casa in Italia, ottobre 2026 (3,70%; il calcolo usa 3,72%). <a href="https://data.ecb.europa.eu/data/datasets/MIR">link</a></li>
+<li>Agenzia delle Entrate, «L'acquisto della casa: le imposte e le agevolazioni fiscali», ottobre 2025. <a href="https://www.agenziaentrate.gov.it/portale/documents/d/guest/guida_acquisto_casa_le_imposte_e_le_agevolazioni">link</a></li>
+<li>Testo unico delle imposte sui redditi, art. 15 (detrazione del 19%).</li>
+<li>Eurostat, <code>irt_lt_mcby_a</code>: rendimento dei titoli di Stato italiani a 10 anni, 2025. <a href="https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_a/default/table">link</a></li>
+<li>Agenzia delle Entrate e MEF, «Gli immobili in Italia 2023»: da qui la stima del valore catastale. <a href="https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/pubblicazioni">link</a></li>
+<li>Notaio, agenzia, lavori, assicurazione e traslochi sono ipotesi nostre, non dati ufficiali: sostituiscili con i tuoi preventivi.</li>
+</ul>
+</main>
+<footer><div class="wrap">Dati alla Mano · <a href="#" data-link="channel">canale YouTube</a> · Strumenti informativi, non consulenza. · <a href="../impressum/">Impressum</a> · <a href="../privacy/">Privacy</a> · <a href="../contatti/">Contatti</a></div></footer>
+<script src="../assets/config.js"></script>
+<script src="app.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49ee12fd763740b9a7891c7fd0fbfff9"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
