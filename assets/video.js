@@ -9,7 +9,7 @@ document.querySelectorAll("[data-yt]").forEach(function (box) {
   b.innerHTML = '<span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:54px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:26px;line-height:54px">▶</span>';
   var note = document.createElement("p");
   note.className = "hint";
-  note.innerHTML = 'Cliccando carichi il video da YouTube (Google), che riceve il tuo indirizzo IP e può usare cookie. <a href="../privacy/#video">Privacy</a>';
+  note.innerHTML = 'Il video si carica da YouTube. <a href="../privacy/#video">Privacy</a>';
   b.addEventListener("click", function () {
     var f = document.createElement("iframe");
     f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
