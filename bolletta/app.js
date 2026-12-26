@@ -1,6 +1,6 @@
 (function () {
   // Link al video 21: da compilare quando il video è pubblicato (config.js ha solo il video 20).
-  var VIDEO_21_URL = "";
+  var VIDEO_21_URL = "https://www.youtube.com/watch?v=YIpueVKzXC4";
 
   var $ = function (id) { return document.getElementById(id); };
   var fmt = function (n, d) { return n.toLocaleString("it-IT", { maximumFractionDigits: d == null ? 0 : d, minimumFractionDigits: d || 0 }); };
